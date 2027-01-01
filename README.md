@@ -10,6 +10,14 @@ On a circle with an odd number of positions, each label prescribes a pair of sea
 
 [Project directory](projects/README.md) · [Claims and grades](STATUS.md) · [Publication record](HISTORY.md) · [Corrections](CORRECTIONS.md)
 
+## Explore the research
+
+<a href="https://zh3nggg.github.io/match-combinatorics/#research/lists"><img src="docs/research.svg" width="78%" alt="Open the three-dimensional research map"></a>
+
+**[Research map](https://zh3nggg.github.io/match-combinatorics/#research/lists)** · [Text index](https://zh3nggg.github.io/match-combinatorics/#index) · [Offline HTML](https://github.com/zh3nggg/match-combinatorics/raw/refs/heads/main/docs/index.html)
+
+Colour indicates status. Shape identifies recorded AI assistance. Choose a topic to see the argument and its sources. Unnamed points show relationships only. They make no claim to a result or to priority.
+
 ## Research projects
 
 | Project | Central question |

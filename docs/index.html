@@ -1,0 +1,785 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="description" content="Explore the mathematical arguments, open questions and evidence in MATCH.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-pXWgy1IV5jYmzNW8MLarcF+fonn0OTr3Pq13qZV0BCo='; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="data:,">
+<title>Research map · MATCH</title>
+<style>/* Repository shell. All controls, fonts and data work offline. */
+:root{color-scheme:light;--green:#006757;--deep:#06483e;--text:#142f3c;--rule:#d8e2e0;--muted:#506975;--mono:ui-monospace,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;color:var(--text);background:#f3f6f5;font:15px/1.5 "Segoe UI",system-ui,sans-serif}
+a{color:var(--green);text-decoration:underline;text-underline-offset:3px;text-decoration-color:#8bb3ad}
+a:hover{text-decoration-color:currentColor}button,input{font:inherit;color:inherit}button{background:none;border:0;padding:0;cursor:pointer}
+a:focus-visible,button:focus-visible,input:focus-visible,canvas:focus-visible,summary:focus-visible{outline:3px solid #ca7829;outline-offset:3px}
+.skip{position:absolute;top:-100px;left:2%;padding:12px;background:white;z-index:5}.skip:focus{top:0}
+header{background:#fff;border-bottom:1px solid var(--rule)}
+.page{width:min(1580px,94%);margin:0 auto}
+.mast,.brand,nav,.version,.row,.links,.act,.section-head,footer{display:flex;align-items:center;gap:12px}
+.mast{padding:14px 0;gap:24px}.brand{font:bold 23px/1.2 Georgia,serif;letter-spacing:3.5px;text-decoration:none;color:#112f3a;gap:9px}
+.mast h1{font-size:17px;font-weight:580;letter-spacing:-.3px;line-height:1.35;padding:0 0 0 22px;margin:0;border-left:1px solid #c6d9d4}
+.mast h1 span{font-weight:450;color:#475f6d}
+nav{margin-left:auto;gap:22px;font-size:13px;font-weight:560}
+nav a,.version a,.help3 a{text-decoration:none}nav a:hover,.version a:hover,.help3 a:hover{text-decoration:underline}
+.repo{background:#e5f3ee;padding:7px 12px;border-radius:7px}.version{justify-content:space-between;font:12px/1.7 var(--mono);color:var(--muted);padding:11px 1px}
+.version span:first-child{font:600 11px/1.45 "Segoe UI",sans-serif;letter-spacing:1.8px;text-transform:uppercase}
+.dot{padding:0 10px}.cosmos{box-shadow:0 6px 20px #1f484207}
+.links,.row,.act{flex-wrap:wrap;gap:7px}.links a{background:#edf4f2;border-radius:5px;padding:5px 8px;text-decoration:none;font-weight:600}
+.links a:hover,.jump:hover{background:#d5ede6}.jump{color:var(--deep);font-size:13px;border:1px solid #a7c7c1;border-radius:7px;padding:6px 10px;font-weight:600}
+.inspector p{margin:10px 0 15px}.act:empty,.links:empty{display:none}.indexLink{padding:3px 7px;font-size:12px}
+.reading{padding-top:32px;scroll-margin-top:6px}
+.section-head{justify-content:space-between;margin-bottom:16px}.section-head a{font-size:13px}
+h2{font-size:23px;margin:0;letter-spacing:-.6px;line-height:1.3}
+.notes{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}
+article{border-top:1px solid #c7d7d4;padding-top:15px}article h3{margin:0;font-size:16px;font-weight:620}
+article p{font-size:14px;color:#3c5664;line-height:1.7;margin:8px 0 0}
+details{border-block-start:1px solid #cad9d6}summary{cursor:pointer;padding:14px 0;font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(345px,100%),1fr));gap:10px 30px;padding:4px 0 20px;font-size:13px}
+.grid li{border-left:3px solid #9dbcb8;padding-left:9px;min-width:0;list-style:none;overflow-wrap:anywhere}
+.grid a{font-weight:600}.grid small{font-size:12px;color:#536975;display:block;margin:4px 0}
+.grid a+a{font-weight:400;font-size:12px}.grid p{margin:4px 0;font-size:13px;line-height:1.6}
+footer{padding:27px 0;margin-top:22px;border-top:1px solid var(--rule);font-size:12px;line-height:1.8;color:var(--muted);flex-wrap:wrap}
+footer a:last-child{margin-left:auto}
+@media(max-width:980px){
+ .mast{gap:14px}.mast h1{font-size:15px;padding-left:14px}.mast h1 span{display:block}
+ .notes{grid-template-columns:1fr;gap:20px}.page{width:96%}nav{gap:14px}
+}
+@media(max-width:660px){
+ .page{width:calc(100% - 22px)}.mast{padding:10px 0;flex-wrap:wrap;gap:8px}.mast .brand{font-size:18px;gap:5px;letter-spacing:2px}.brand svg{width:31px;height:31px}
+ .mast h1{order:3;flex:0 0 100%;font-size:16px;padding:0;margin:0;border:0}.mast h1 span{display:inline}
+ nav{gap:10px;font-size:12px}.repo{padding:5px 8px}.version span:first-child{display:none}.version{font-size:11px;justify-content:flex-end;padding:6px 0}
+ .reading{padding:25px 6px 0}.section-head h2{font-size:19px}
+ footer{display:block;padding-inline:5px}footer a:last-child{display:block}
+}
+@media(max-width:385px){.mast nav a:nth-child(2){display:none}.mast h1{font-size:14px}.mast .brand{font-size:16px}}
+.cosmos{--sky:#0e2230;border-radius:16px;background:white;border:1px solid var(--rule);overflow:hidden}.spacebar,.switcher,.locate,.tools3,.cluster,.spacekey,.help3,.stats3{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.spacebar{padding:10px 14px;gap:14px}.spacebar button,.help3 button{padding:6px 12px;font-size:13px;border-radius:7px;line-height:1.55}.spacebar button:hover,.help3 button:hover{background:#e5f1ed}.switcher{border-radius:8px;background:#edf3f1;padding:3px;gap:2px}.switcher button{font-weight:600}.switcher button[aria-pressed=true]{background:var(--deep);color:#fff}.locate{margin-left:auto;max-width:100%;flex-wrap:nowrap;gap:3px}.locate input{font-size:13px;min-width:0;width:clamp(200px,23vw,370px);border:1px solid #b7cbc4;border-radius:7px;background:#fcfdfc;padding:5px 10px}.locate button{color:var(--green);font-weight:600;white-space:nowrap}.spacebar>[data-cmd=expand]{color:var(--deep);background:#eff6f2}
+.spacegrid{display:grid;grid-template-columns:minmax(0,1fr) clamp(315px,26%,385px);border-block:1px solid var(--rule);height:clamp(555px,70vh,900px)}
+.sky{background:radial-gradient(ellipse at 42% 42%,#183745 0,#102a37 49%,var(--sky) 94%);position:relative;display:grid;grid-template-rows:auto minmax(0,1fr) auto;min-height:0;min-width:0;color:#e0f0f3}
+.tools3,.spacekey{justify-content:space-between;padding:11px 19px;font-size:12px;gap:9px}.stats3{font:12px/1.6 "Segoe UI",system-ui,sans-serif;letter-spacing:.6px;color:#c5dbe4}
+.cluster{gap:4px}.cluster button,.edge3{font-size:12px;padding:3px 10px;border-radius:6px;color:#ccdde1}.cluster button:hover,.cluster button[aria-pressed=true]{color:#fff;background:#2c4d5b}.sky button:hover,.sky button:focus-visible{color:#fff}.sky button:focus-visible{outline-color:#fed783}
+#universe{width:100%;height:100%;cursor:grab;min-width:0;min-height:0;touch-action:none;display:block;user-select:none;outline-offset:-3px}
+.spaceops{position:absolute;top:50%;transform:translateY(-50%);right:10px;display:grid;overflow:hidden;border:1px solid #597783;border-radius:8px;background:#0f2735db}.spaceops button{width:32px;height:34px;text-align:center;line-height:1;font-size:19px;color:#d9eef4}.spaceops button+button{border-top:1px solid #4d6873}.spaceops button:hover{background:#2d4d5c}
+.spacekey{border-top:1px solid #31515d;justify-content:flex-start;gap:8px 18px;font-size:12px;font-weight:600}.sep3{width:1px;height:16px;background:#57737f}.edge3{padding:1px 5px;font-weight:400}.edge3:before{content:"";display:inline-block;width:25px;border-top:2px solid #c0d3d9;vertical-align:middle;margin-right:6px}.edge3.method:before{border-top-style:dashed}.edge3.idea:before{border-top-style:dotted}.edge3[aria-pressed=false]{opacity:.47;text-decoration:line-through}
+.inspector{overflow:auto;scrollbar-width:thin;padding:19px 21px;min-width:0;overscroll-behavior:contain}.inspector h2{font-size:23px;letter-spacing:-.3px;overflow-wrap:anywhere;line-height:1.45;margin:12px 0 8px}.inspector .row{justify-content:flex-start;flex-wrap:wrap;gap:7px}.inspector small,.inspector .row button{font-size:12px;color:var(--muted)}.inspector .row button{margin-left:auto;color:var(--green)}.inspector p{color:#385050;font-size:14px;line-height:1.75;overflow-wrap:anywhere}.inspector .links{margin:12px 0}.inspector .links a{font-size:12px}.inspector .act:empty{display:none}.around{margin-top:16px}.around h4{font-size:12px;font-weight:600;margin:0;color:var(--muted);letter-spacing:1px}.around h4 span{margin-left:7px;color:var(--deep);font:13px var(--mono)}.adjacent{display:block;width:100%;padding:10px 0;border-bottom:1px solid var(--rule);text-align:left}.adjacent strong{display:flex;align-items:center;gap:6px;font-size:14px;line-height:1.55;overflow-wrap:anywhere}.adjacent>span:not(:empty){display:block;font-size:12.5px;color:#546a68;line-height:1.6;margin-top:3px}.adjacent:hover strong{color:var(--green)}.adjacent .by{font-size:10px;padding:1px 5px}
+.help3,.explain3{font-size:12px;color:var(--muted);padding:9px 15px;line-height:1.7}.help3{padding-bottom:3px}.help3>span{margin-right:auto}.help3 button{color:var(--deep);font-size:12px;padding:3px 7px}.explain3{padding-top:2px;padding-bottom:12px}
+.immersion{overflow:hidden}.cosmos.enlarged{position:fixed;inset:0;z-index:100;display:grid;grid-template-rows:auto minmax(0,1fr) auto;border:0;border-radius:0}.cosmos.enlarged .spacegrid{height:auto;min-height:0}.enlarged .explain3{display:none}
+@media(min-width:1600px){.spacegrid{height:clamp(650px,74vh,995px)}}
+@media(max-width:1020px){.spacegrid{grid-template-columns:minmax(0,1fr) 295px}.spacekey{gap:6px 11px}.inspector{padding:16px}.sep3{display:none}}
+@media(max-width:850px){.spacegrid{display:grid;grid-template-columns:1fr;grid-template-rows:clamp(420px,65vh,700px) auto;height:auto}.spacebar{padding:8px;gap:6px}.spacekey,.tools3{padding:9px 11px}.inspector{overflow:visible}.cosmos.enlarged .spacegrid{grid-template-rows:minmax(0,1fr) minmax(128px,27vh)}.enlarged .inspector{overflow:auto}.locate input{width:28vw}.help3{gap:4px}.enlarged .help3>span{display:none}}
+@media(max-width:585px){.showspace .heading h1{font-size:24px}.showspace nav{gap:8px 15px}.spacebar button{font-size:12px;padding:5px 8px}.spacebar .locate{order:3;flex:1 1 100%;width:100%}.spacebar .locate input{flex:1;width:20px;line-height:1.55}.spacebar>[data-cmd=expand]{margin-left:auto}.spacegrid{grid-template-rows:clamp(410px,59vh,660px) auto}.cluster button{padding:2px 6px;font-size:11px}.stats3{font-size:11px;letter-spacing:0}.spaceops{right:4px}.spaceops button{width:25px;height:29px;font-size:16px}.spacekey{gap:5px 9px;font-size:11px}.edge3{padding:1px 3px;font-size:11px}.edge3:before{width:16px;margin-right:4px}.help3,.explain3{font-size:11px}.spacekey .spaceby:last-of-type{margin-right:8px}.tools3{gap:5px;padding:9px 7px}.explain3,.help3{padding-inline:10px}.inspector h2{font-size:20px}.immersion .spacegrid{grid-template-rows:minmax(0,1fr) 155px}.immersion .locate{display:none}}
+@media print{.sky{print-color-adjust:exact}.cosmos,.cosmos.enlarged{position:static;display:block}.spacegrid{display:block;height:auto}.inspector{max-height:none;overflow:visible}.spacebar,.spaceops,.help3,.tools3 button{display:none}.sky{height:480px;break-inside:avoid}}
+.orbit{min-width:0;min-height:0;position:relative}
+.spacekey{display:grid;grid-template-columns:1fr;padding-block:10px 12px;gap:7px;line-height:1.55;border-top:1px solid #335462;background:#0d2430b0}
+.colourKey,.shapeKey,.provenance{display:flex;align-items:center;gap:4px 13px;flex-wrap:wrap}
+.keytitle{font-weight:500;min-width:65px;color:#a8c0cc}
+.colourKey button{color:#f3f6f7;font-size:12px;line-height:1.6;border-radius:4px;padding:1px 3px}
+.colourKey button:before{display:inline-block;content:"";vertical-align:1px;border-radius:3px;background:var(--state);width:10px;height:10px;margin-right:6px;vertical-align:0}
+.colourKey button:hover{background:#355464}.colourKey button[aria-pressed=false]{opacity:.56;text-decoration:line-through}
+.colourKey small{color:#c6d3db;font-size:11px;font-variant-numeric:tabular-nums;margin-left:2px}
+.provenance{font-size:12px;gap:5px;font-weight:550;display:inline-flex;white-space:nowrap;line-height:1.35}
+.provenance i,.glyph{font-style:normal;font-size:15px;line-height:1.2}
+.inspector .provenance{color:#435a62}.inspector .glyph{display:none}
+.inspector h2{line-height:1.25;margin:14px 0 6px;letter-spacing:-.4px}
+.fidelity{font-size:12px;color:#536c71;margin-bottom:12px;line-height:1.5;overflow-wrap:anywhere}
+.statePill{border-radius:4px;padding:3px 7px;font-size:12px;line-height:1.4;display:inline-block;font-weight:650;white-space:nowrap}
+.statePill.published{color:#085440;background:#d1f6e8}.statePill.review{background:#fff1ce;color:#734009}
+.statePill.working{background:#ddecff;color:#154e8f}.statePill.candidate{background:#f9e3ff;color:#792686}
+.statePill.reference,.statePill.internal{background:#e5edf1;color:#374d5a}
+.kindName{font-size:11px;font-weight:600;color:#556b76;margin-left:7px}
+.adjacent .provenance{font-size:11px;margin-left:4px}.adjacent .provenance i{font-size:12px}.adjacent .statePill{font-size:11px;padding:1px 5px}
+.adjacent strong{line-height:1.3;margin-bottom:5px}.relation+.relation{border-top:1px solid var(--rule)}
+.adjacent{border-bottom:0}.adjacent:hover{background:#f5f9fa}
+.relation .links{margin:0 0 10px}.relation .links a{padding:0;background:transparent;font-weight:550}
+.readout{position:absolute;left:15px;top:3px;padding:5px 10px;max-width:80%;background:#09202ff0;color:#e2fbfc;border-left:3px solid #7ecbb8;overflow-wrap:anywhere;font-size:12px;pointer-events:none;z-index:1}
+.help3 button[aria-pressed=true]{background:#e3f2ee}
+@media(max-width:1110px){
+ .keytitle{min-width:0}.spacekey{padding-inline:13px}.colourKey,.shapeKey{gap:4px 8px}
+ .spacegrid{grid-template-columns:minmax(0,1fr) 298px}
+}
+@media(max-width:850px){
+ .spacegrid{grid-template-columns:minmax(0,1fr);grid-template-rows:clamp(450px,63vh,740px) auto}
+ .inspector{padding-inline:20px}.spacekey{gap:7px}.tools3{gap:5px 9px}
+}
+@media(max-width:585px){
+ .shapeKey,.colourKey{gap:5px 8px}.provenance,.colourKey button,.keytitle,.colourKey small{font-size:11px}
+ .colourKey button{padding:0 1px}.keytitle{display:none}.provenance i{font-size:13px}.colourKey button:before{width:8px;height:8px;margin-right:4px}
+ .spacekey{padding:8px 10px;gap:6px}.cluster{gap:2px}.cluster button{padding:3px 5px}.spacebar button{padding-inline:7px}
+ .spacegrid{grid-template-rows:clamp(435px,60svh,650px) auto}.inspector{padding:15px}.inspector p{margin-block:8px}
+ .readout{font-size:11px;left:8px}.spaceops{right:4px}.spaceops button{width:26px;height:31px}
+}
+@media(max-height:500px) and (orientation:landscape){
+ .enlarged .spacegrid{grid-template-columns:minmax(0,1fr) 235px;grid-template-rows:minmax(0,1fr)}
+ .cosmos.enlarged .help3{display:none}.enlarged .spacekey{gap:4px;padding:5px}
+}
+
+.colourKey button:disabled,.colourKey button:disabled[aria-pressed=false]{opacity:.76;text-decoration:none;cursor:default}
+.inspector .around .adjacent strong{font-weight:620}.tools3,.shapeKey,.colourKey{row-gap:5px}
+@media(min-width:1050px){.spacekey .keytitle{min-width:49px}.spacekey .colourKey{column-gap:11px}}
+
+.edge3.context:before{border:none;height:2px;background:repeating-linear-gradient(90deg,#d4bddb 0 7px, transparent 7px 10px,#d4bddb 10px 12px, transparent 12px 15px)}
+.statePill.internal{color:#7c2d10;background:#ffe4d5}
+@media(min-width:850px){.shapeKey,.colourKey{column-gap:11px}.shapeKey .provenance{font-size:11.5px}}
+@media(max-width:600px){.spacegrid{grid-template-rows:clamp(470px,64svh,700px) auto}.colourKey,.shapeKey{gap:4px 9px}.help3 button{padding:3px 4px}}</style>
+</head>
+<body>
+<a href="#index" class="skip">Skip to text index</a>
+<header><div class="page mast">
+<a href="https://github.com/zh3nggg/match-combinatorics" class="brand" aria-label="MATCH repository">
+<svg xmlns="http://www.w3.org/2000/svg" width="52" height="46" viewBox="0 0 56 48" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 6 39 18L8 42M8 24 47 6M8 6 47 42M8 42 47 6"/><circle cx="8" cy="6" r="3.6" fill="white"/><circle cx="47" cy="6" r="3.6" fill="white"/><circle cx="8" cy="24" r="3.6" fill="white"/><circle cx="47" cy="24" r="3.6" fill="white"/><circle cx="8" cy="42" r="3.6" fill="white"/><circle cx="47" cy="42" r="3.6" fill="white"/></svg>MATCH</a>
+<h1>Research map</h1>
+<nav aria-label="Repository"><a href="#about">Guide</a><a href="https://github.com/zh3nggg/match-combinatorics/blob/main/STATUS.md">Claims ↗</a><a href="https://github.com/zh3nggg/match-combinatorics" class="repo">GitHub ↗</a></nav>
+</div></header>
+<main class="page">
+<div class="version"><span>Discrete mathematics</span>
+<span><a href="https://github.com/zh3nggg/match-combinatorics/tree/88158d275ac978611c6fd7861fa903926b7f3ef4">Source 88158d27 ↗</a></span></div>
+<section id="viewer" aria-label="Interactive research map">
+<noscript>Turn on JavaScript to rotate the graphs. The complete text index below works without scripts.</noscript>
+</section>
+<section class="reading" id="about">
+<div class="section-head"><h2>Reading the map</h2><a href="#index">Text index ↓</a></div>
+<div class="notes">
+<article><h3>Arrows follow the argument</h3>
+<p>Choose a topic to read its incoming and outgoing connections. Each connection links to the passage behind it. The research view is a selection of proof steps, comparisons and questions. A dash-dot line shows the direction of a recorded connection whose details remain private.</p>
+<p>The public proofs in this edition are written arguments. No Lean certificate is claimed.</p></article>
+<article><h3>Colour records status</h3>
+<p>Published means a result or argument is public in this repository. A candidate is a question left open in the cited note. Work in progress and review are separate stages when disclosed. Counts refer only to items on this map. Unnamed points make no claim to a result, a date of discovery or priority.</p>
+<p>Grades follow the <a href="https://github.com/zh3nggg/match-combinatorics/blob/main/STATUS.md">claims register</a>. <b>L</b> means Lean verified, <b>P</b> a written argument read by an AI referee, and <b>C</b> an argument conditional on listed inputs. The project has had no external peer review.</p></article>
+<article><h3>Shape records provenance</h3>
+<p>The work is directed by <a href="https://github.com/zh3nggg">zh3nggg</a>. Circles mark GPT assistance, diamonds Claude assistance and triangles public questions. Squares denote earlier work. Hexagons mark external modules. A symbol identifies a recorded contribution and does not imply sole authorship.</p>
+<p>Focus the canvas to use arrow keys, + or −, F to centre and R to reset. Expand opens a larger view. Esc closes it. Use the text index to reach any node directly.</p></article>
+</div>
+</section>
+<section id="index" class="reading">
+<div class="section-head"><h2>Text index</h2><a href="#research">Back to map ↑</a></div>
+<details><summary>Research topics · 14</summary><ul class="grid"><li><a href="#research/cancellation">Cancellation examples</a><small>P · Written proof</small><p>At orders 9 and 15 there are equally many positive and negative packings with a fixed uncovered vertex, although packings exist.</p><a href="https://github.com/zh3nggg/match-combinatorics/blob/88158d275ac978611c6fd7861fa903926b7f3ef4/projects/cyclic-assignments/signed-counts.md?plain=1#L500-L521">Source ↗</a></li><li><a href="#research/count">How many packings?</a><small>P · Written proof</small><p>Separate arguments count translates for one unused vertex and give a product lower bound on starting lists for several unused vertices.</p><a href="https://github.com/zh3nggg/match-combinatorics/blob/88158d275ac978611c6fd7861fa903926b7f3ef4/projects/cyclic-assignments/signed-counts.md?plain=1#L455-L498">Source ↗</a></li><li><a href="#research/cycles">Cycle expansion</a><small>P · Written proof</small><p>Expanding over injections and then over cycles makes the losses from the labelling factorial visible.</p><a href="https://github.com/zh3nggg/match-combinatorics/blob/88158d275ac978611c6fd7861fa903926b7f3ef4/projects/cyclic-assignments/signed-counts.md?plain=1#L167-L222">Source ↗</a></li><li><a href="#research/digit">An extra digit</a><small>P · Written proof</small><p>When the total width is small, the extreme coefficients of a Laurent polynomial determine an additional congruence.</p><a href="https://github.com/zh3nggg/match-combinatorics/blob/88158d275ac978611c6fd7861fa903926b7f3ef4/projects/cyclic-assignments/signed-counts.md?plain=1#L223-L263">Source ↗</a></li><li><a href="#research/frequencies">Separating frequencies</a><small>P · Written proof</small><p>Cyclotomic relations separate ratios of two nonidentical sine columns at distinct invertible frequencies.</p><a href="https://github.com/zh3nggg/match-combinatorics/blob/88158d275ac978611c6fd7861fa903926b7f3ef4/projects/cyclic-assignments/signed-counts.md?plain=1#L290-L321">Source ↗</a></li><li><a href="#research/interpolation">Independent starts</a><small>P · Written proof</small><p>A nonzero top coefficient of a divided Vandermonde determinant guarantees a packing on every admissible product of lists.</p><a href="https://github.com/zh3nggg/match-combinatorics/blob/88158d275ac978611c6fd7861fa903926b7f3ef4/projects/cyclic-assignments/signed-counts.md?plain=1#L82-L130">Source ↗</a></li><li><a href="#research/lists">Two-distance criterion</a><small>P · Written proof</small><p>Three or five seats stay vacant. Every label has at least 2k − 1 available starts. With at most two distances, the divisor inequalities are necessary and sufficient for all choices of lists.</p><a href="https://github.com/zh3nggg/match-combinatorics/blob/88158d275ac978611c6fd7861fa903926b7f3ef4/projects/cyclic-assignments/signed-counts.md?plain=1#L53-L63">Source ↗</a></li><li><a href="#research/many">More than two distances</a><small>P · Written proof</small><p>A width bound keeps the degree of a nonzero polynomial below the degree of the cyclotomic polynomial. This yields a sufficient condition for arbitrary distance sets.</p><a href="https://github.com/zh3nggg/match-combinatorics/blob/88158d275ac978611c6fd7861fa903926b7f3ef4/projects/cyclic-assignments/signed-counts.md?plain=1#L441-L453">Source ↗</a></li><li><a href="#research/marked">A marked pair</a><small>P · Written proof</small><p>A telescoping sum of signed differences forces many placements whose distinguished pair starts at one of the specified positions.</p><a href="https://github.com/zh3nggg/match-combinatorics/blob/88158d275ac978611c6fd7861fa903926b7f3ef4/projects/cyclic-assignments/signed-counts.md?plain=1#L361-L390">Source ↗</a></li><li><a href="#research/necessity">Divisor obstruction</a><small>P · Written proof</small><p>A family of forbidden starts can remove enough residue classes to block all placements when a divisor bound fails.</p><a href="https://github.com/zh3nggg/match-combinatorics/blob/88158d275ac978611c6fd7861fa903926b7f3ef4/projects/cyclic-assignments/signed-counts.md?plain=1#L276-L288">Source ↗</a></li><li><a href="#research/precision">Prime powers</a><small>P · Written proof</small><p>After division by r!, the signed count agrees with the product of the differences to a precision controlled by active labels and total width. Examples attain each stated exponent.</p><a href="https://github.com/zh3nggg/match-combinatorics/blob/88158d275ac978611c6fd7861fa903926b7f3ef4/projects/cyclic-assignments/signed-counts.md?plain=1#L29-L51">Source ↗</a></li><li><a href="#research/roots">Deleting frequencies</a><small>P · Written proof</small><p>After unavailable frequencies are removed, the two-distance coefficient reduces to coefficients of real-rooted polynomials. Two different ratios prevent the required cancellations.</p><a href="https://github.com/zh3nggg/match-combinatorics/blob/88158d275ac978611c6fd7861fa903926b7f3ef4/projects/cyclic-assignments/signed-counts.md?plain=1#L323-L359">Source ↗</a></li><li><a href="#research/sign">Signed packing count</a><small>P · Written proof</small><p>For a fixed uncovered vertex, the coefficient equals the difference between the two numbers of labelled packings of opposite signs.</p><a href="https://github.com/zh3nggg/match-combinatorics/blob/88158d275ac978611c6fd7861fa903926b7f3ef4/projects/cyclic-assignments/signed-counts.md?plain=1#L132-L166">Source ↗</a></li><li><a href="#research/translation">One vacant seat</a><small>E · Earlier result</small><p>Each pair can rule out two common translations. In a group of order 2r + 1 at least one translation remains. General existence was reported by Graham.</p><a href="https://github.com/zh3nggg/match-combinatorics/blob/88158d275ac978611c6fd7861fa903926b7f3ef4/projects/cyclic-assignments/signed-counts.md?plain=1#L17-L19">Source ↗</a></li></ul></details><details><summary>Research connections · 18</summary><ul class="grid"><li><a href="#research/translation">One vacant seat</a> → <a href="#research/lists">Two-distance criterion</a><small>Comparison</small><p>A single translation orbit can be blocked once more seats are left unused.</p><a href="https://github.com/zh3nggg/match-combinatorics/blob/88158d275ac978611c6fd7861fa903926b7f3ef4/projects/cyclic-assignments/signed-counts.md?plain=1#L17-L19">Evidence ↗</a></li><li><a href="#research/interpolation">Independent starts</a> → <a href="#research/sign">Signed packing count</a><small>Proof step</small><p>With one hole the coefficient has a signed combinatorial interpretation.</p><a href="https://github.com/zh3nggg/match-combinatorics/blob/88158d275ac978611c6fd7861fa903926b7f3ef4/projects/cyclic-assignments/signed-counts.md?plain=1#L132-L165">Evidence ↗</a></li><li><a href="#research/sign">Signed packing count</a> → <a href="#research/cycles">Cycle expansion</a><small>Proof step</small><p>Labelled injections are counted using the same sine columns.</p><a href="https://github.com/zh3nggg/match-combinatorics/blob/88158d275ac978611c6fd7861fa903926b7f3ef4/projects/cyclic-assignments/signed-counts.md?plain=1#L167-L190">Evidence ↗</a></li><li><a href="#research/cycles">Cycle expansion</a> → <a href="#research/precision">Prime powers</a><small>Proof step</small><p>Cycle contributions control the denominators at the chosen prime.</p><a href="https://github.com/zh3nggg/match-combinatorics/blob/88158d275ac978611c6fd7861fa903926b7f3ef4/projects/cyclic-assignments/signed-counts.md?plain=1#L190-L222">Evidence ↗</a></li><li><a href="#research/digit">An extra digit</a> → <a href="#research/precision">Prime powers</a><small>Proof step</small><p>The width argument sharpens the basic valuation bound.</p><a href="https://github.com/zh3nggg/match-combinatorics/blob/88158d275ac978611c6fd7861fa903926b7f3ef4/projects/cyclic-assignments/signed-counts.md?plain=1#L223-L263">Evidence ↗</a></li><li><a href="#research/cycles">Cycle expansion</a> → <a href="#research/digit">An extra digit</a><small>Proof step</small><p>The expansion isolates the terms that can affect the next digit.</p><a href="https://github.com/zh3nggg/match-combinatorics/blob/88158d275ac978611c6fd7861fa903926b7f3ef4/projects/cyclic-assignments/signed-counts.md?plain=1#L212-L253">Evidence ↗</a></li><li><a href="#research/necessity">Divisor obstruction</a> → <a href="#research/lists">Two-distance criterion</a><small>Proof step</small><p>The divisor tests are forced by explicit lists.</p><a href="https://github.com/zh3nggg/match-combinatorics/blob/88158d275ac978611c6fd7861fa903926b7f3ef4/projects/cyclic-assignments/signed-counts.md?plain=1#L276-L288">Evidence ↗</a></li><li><a href="#research/frequencies">Separating frequencies</a> → <a href="#research/roots">Deleting frequencies</a><small>Proof step</small><p>Two different ratios give independent equations after the deletions.</p><a href="https://github.com/zh3nggg/match-combinatorics/blob/88158d275ac978611c6fd7861fa903926b7f3ef4/projects/cyclic-assignments/signed-counts.md?plain=1#L323-L359">Evidence ↗</a></li><li><a href="#research/roots">Deleting frequencies</a> → <a href="#research/lists">Two-distance criterion</a><small>Proof step</small><p>Sufficiency follows by finding a nonzero coefficient.</p><a href="https://github.com/zh3nggg/match-combinatorics/blob/88158d275ac978611c6fd7861fa903926b7f3ef4/projects/cyclic-assignments/signed-counts.md?plain=1#L323-L359">Evidence ↗</a></li><li><a href="#research/interpolation">Independent starts</a> → <a href="#research/lists">Two-distance criterion</a><small>Proof step</small><p>A common nonvanishing coefficient works on every product of admissible lists.</p><a href="https://github.com/zh3nggg/match-combinatorics/blob/88158d275ac978611c6fd7861fa903926b7f3ef4/projects/cyclic-assignments/signed-counts.md?plain=1#L265-L274">Evidence ↗</a></li><li><a href="#research/sign">Signed packing count</a> → <a href="#research/marked">A marked pair</a><small>Proof step</small><p>Tracking one pair refines the signed enumeration by its initial vertex.</p><a href="https://github.com/zh3nggg/match-combinatorics/blob/88158d275ac978611c6fd7861fa903926b7f3ef4/projects/cyclic-assignments/signed-counts.md?plain=1#L391-L434">Evidence ↗</a></li><li><a href="#research/marked">A marked pair</a> → <a href="#research/many">More than two distances</a><small>Comparison</small><p>Keeping more frequencies out of the product leads to a degree test.</p><a href="https://github.com/zh3nggg/match-combinatorics/blob/88158d275ac978611c6fd7861fa903926b7f3ef4/projects/cyclic-assignments/signed-counts.md?plain=1#L441-L453">Evidence ↗</a></li><li><a href="#research/interpolation">Independent starts</a> → <a href="#research/many">More than two distances</a><small>Proof step</small><p>The width condition proves the coefficient is nonzero.</p><a href="https://github.com/zh3nggg/match-combinatorics/blob/88158d275ac978611c6fd7861fa903926b7f3ef4/projects/cyclic-assignments/signed-counts.md?plain=1#L441-L453">Evidence ↗</a></li><li><a href="#research/interpolation">Independent starts</a> → <a href="#research/count">How many packings?</a><small>Proof step</small><p>Reducing on the product grid also bounds the number of successes.</p><a href="https://github.com/zh3nggg/match-combinatorics/blob/88158d275ac978611c6fd7861fa903926b7f3ef4/projects/cyclic-assignments/signed-counts.md?plain=1#L473-L498">Evidence ↗</a></li><li><a href="#research/precision">Prime powers</a> → <a href="#research/count">How many packings?</a><small>Proof step</small><p>A known nonzero signed count bounds the number of unsigned packings.</p><a href="https://github.com/zh3nggg/match-combinatorics/blob/88158d275ac978611c6fd7861fa903926b7f3ef4/projects/cyclic-assignments/signed-counts.md?plain=1#L457-L471">Evidence ↗</a></li><li><a href="#research/translation">One vacant seat</a> → <a href="#research/count">How many packings?</a><small>Proof step</small><p>Each orbit of solutions contributes at least one permitted translate.</p><a href="https://github.com/zh3nggg/match-combinatorics/blob/88158d275ac978611c6fd7861fa903926b7f3ef4/projects/cyclic-assignments/signed-counts.md?plain=1#L457-L471">Evidence ↗</a></li><li><a href="#research/marked">A marked pair</a> → <a href="#research/cancellation">Cancellation examples</a><small>Comparison</small><p>A position can be forced even in an example with total count zero after signs.</p><a href="https://github.com/zh3nggg/match-combinatorics/blob/88158d275ac978611c6fd7861fa903926b7f3ef4/projects/cyclic-assignments/signed-counts.md?plain=1#L424-L439">Evidence ↗</a></li><li><a href="#research/cancellation">Cancellation examples</a> → <a href="#research/sign">Signed packing count</a><small>Comparison</small><p>A vanishing signed count alone does not exclude solutions.</p><a href="https://github.com/zh3nggg/match-combinatorics/blob/88158d275ac978611c6fd7861fa903926b7f3ef4/projects/cyclic-assignments/signed-counts.md?plain=1#L500-L521">Evidence ↗</a></li></ul></details><details><summary>Unnamed topics · 9</summary><ul class="grid"><li><a href="#research/R01">R01</a><small>Unreleased</small></li><li><a href="#research/R02">R02</a><small>Unreleased</small></li><li><a href="#research/R03">R03</a><small>Unreleased</small></li><li><a href="#research/R04">R04</a><small>Unreleased</small></li><li><a href="#research/R05">R05</a><small>Unreleased</small></li><li><a href="#research/R06">R06</a><small>Unreleased</small></li><li><a href="#research/R07">R07</a><small>Unreleased</small></li><li><a href="#research/R08">R08</a><small>Unreleased</small></li><li><a href="#research/R09">R09</a><small>Unreleased</small></li></ul></details>
+</section>
+<footer>© zh3nggg · <a href="https://github.com/zh3nggg/match-combinatorics/blob/88158d275ac978611c6fd7861fa903926b7f3ef4/LICENSE">Code Apache-2.0 · Text and figures CC BY 4.0</a><a href="https://github.com/zh3nggg/match-combinatorics/tree/main/atlas">Build this map ↗</a></footer>
+</main>
+<script type="application/json" id="data">{"sha":"88158d275ac978611c6fd7861fa903926b7f3ef4","name":"MATCH","start":"lists","firstFile":null,"mathlib":null,"graph":{"concepts":{"lists":{"label":"Two-distance criterion","note":"Three or five seats stay vacant. Every label has at least 2k − 1 available starts. With at most two distances, the divisor inequalities are necessary and sufficient for all choices of lists.","tag":"P · Written proof","state":"published","links":[["Read the argument","https://github.com/zh3nggg/match-combinatorics/blob/88158d275ac978611c6fd7861fa903926b7f3ef4/projects/cyclic-assignments/signed-counts.md?plain=1#L53-L63"]],"owner":"gpt","extras":[]},"translation":{"label":"One vacant seat","note":"Each pair can rule out two common translations. In a group of order 2r + 1 at least one translation remains. General existence was reported by Graham.","tag":"E · Earlier result","state":"published","links":[["Read the argument","https://github.com/zh3nggg/match-combinatorics/blob/88158d275ac978611c6fd7861fa903926b7f3ef4/projects/cyclic-assignments/signed-counts.md?plain=1#L17-L19"],["Earlier work","https://hexagonmath.org/2612.11379v1"]],"owner":"lab","extras":[]},"interpolation":{"label":"Independent starts","note":"A nonzero top coefficient of a divided Vandermonde determinant guarantees a packing on every admissible product of lists.","tag":"P · Written proof","state":"published","links":[["Read the argument","https://github.com/zh3nggg/match-combinatorics/blob/88158d275ac978611c6fd7861fa903926b7f3ef4/projects/cyclic-assignments/signed-counts.md?plain=1#L82-L130"]],"owner":"gpt","extras":[]},"sign":{"label":"Signed packing count","note":"For a fixed uncovered vertex, the coefficient equals the difference between the two numbers of labelled packings of opposite signs.","tag":"P · Written proof","state":"published","links":[["Read the argument","https://github.com/zh3nggg/match-combinatorics/blob/88158d275ac978611c6fd7861fa903926b7f3ef4/projects/cyclic-assignments/signed-counts.md?plain=1#L132-L166"]],"owner":"gpt","extras":[]},"cycles":{"label":"Cycle expansion","note":"Expanding over injections and then over cycles makes the losses from the labelling factorial visible.","tag":"P · Written proof","state":"published","links":[["Read the argument","https://github.com/zh3nggg/match-combinatorics/blob/88158d275ac978611c6fd7861fa903926b7f3ef4/projects/cyclic-assignments/signed-counts.md?plain=1#L167-L222"]],"owner":"gpt","extras":[]},"precision":{"label":"Prime powers","note":"After division by r!, the signed count agrees with the product of the differences to a precision controlled by active labels and total width. Examples attain each stated exponent.","tag":"P · Written proof","state":"published","links":[["Read the argument","https://github.com/zh3nggg/match-combinatorics/blob/88158d275ac978611c6fd7861fa903926b7f3ef4/projects/cyclic-assignments/signed-counts.md?plain=1#L29-L51"]],"owner":"gpt","extras":[]},"digit":{"label":"An extra digit","note":"When the total width is small, the extreme coefficients of a Laurent polynomial determine an additional congruence.","tag":"P · Written proof","state":"published","links":[["Read the argument","https://github.com/zh3nggg/match-combinatorics/blob/88158d275ac978611c6fd7861fa903926b7f3ef4/projects/cyclic-assignments/signed-counts.md?plain=1#L223-L263"]],"owner":"gpt","extras":[]},"necessity":{"label":"Divisor obstruction","note":"A family of forbidden starts can remove enough residue classes to block all placements when a divisor bound fails.","tag":"P · Written proof","state":"published","links":[["Read the argument","https://github.com/zh3nggg/match-combinatorics/blob/88158d275ac978611c6fd7861fa903926b7f3ef4/projects/cyclic-assignments/signed-counts.md?plain=1#L276-L288"]],"owner":"gpt","extras":[]},"frequencies":{"label":"Separating frequencies","note":"Cyclotomic relations separate ratios of two nonidentical sine columns at distinct invertible frequencies.","tag":"P · Written proof","state":"published","links":[["Read the argument","https://github.com/zh3nggg/match-combinatorics/blob/88158d275ac978611c6fd7861fa903926b7f3ef4/projects/cyclic-assignments/signed-counts.md?plain=1#L290-L321"]],"owner":"gpt","extras":[]},"roots":{"label":"Deleting frequencies","note":"After unavailable frequencies are removed, the two-distance coefficient reduces to coefficients of real-rooted polynomials. Two different ratios prevent the required cancellations.","tag":"P · Written proof","state":"published","links":[["Read the argument","https://github.com/zh3nggg/match-combinatorics/blob/88158d275ac978611c6fd7861fa903926b7f3ef4/projects/cyclic-assignments/signed-counts.md?plain=1#L323-L359"]],"owner":"gpt","extras":[]},"marked":{"label":"A marked pair","note":"A telescoping sum of signed differences forces many placements whose distinguished pair starts at one of the specified positions.","tag":"P · Written proof","state":"published","links":[["Read the argument","https://github.com/zh3nggg/match-combinatorics/blob/88158d275ac978611c6fd7861fa903926b7f3ef4/projects/cyclic-assignments/signed-counts.md?plain=1#L361-L390"]],"owner":"gpt","extras":[]},"many":{"label":"More than two distances","note":"A width bound keeps the degree of a nonzero polynomial below the degree of the cyclotomic polynomial. This yields a sufficient condition for arbitrary distance sets.","tag":"P · Written proof","state":"published","links":[["Read the argument","https://github.com/zh3nggg/match-combinatorics/blob/88158d275ac978611c6fd7861fa903926b7f3ef4/projects/cyclic-assignments/signed-counts.md?plain=1#L441-L453"]],"owner":"gpt","extras":[]},"count":{"label":"How many packings?","note":"Separate arguments count translates for one unused vertex and give a product lower bound on starting lists for several unused vertices.","tag":"P · Written proof","state":"published","links":[["Read the argument","https://github.com/zh3nggg/match-combinatorics/blob/88158d275ac978611c6fd7861fa903926b7f3ef4/projects/cyclic-assignments/signed-counts.md?plain=1#L455-L498"]],"owner":"gpt","extras":[]},"cancellation":{"label":"Cancellation examples","note":"At orders 9 and 15 there are equally many positive and negative packings with a fixed uncovered vertex, although packings exist.","tag":"P · Written proof","state":"published","links":[["Read the argument","https://github.com/zh3nggg/match-combinatorics/blob/88158d275ac978611c6fd7861fa903926b7f3ef4/projects/cyclic-assignments/signed-counts.md?plain=1#L500-L521"]],"owner":"gpt","extras":[]},"R01":{"label":"R01","tag":"Unnamed topic","owner":"gpt","state":"internal","file":null,"masked":true,"links":[],"note":"Only the position, recorded assistance and current status are shown. No mathematical claim or priority statement accompanies this entry."},"R02":{"label":"R02","tag":"Unnamed topic","owner":"gpt","state":"internal","file":null,"masked":true,"links":[],"note":"Only the position, recorded assistance and current status are shown. No mathematical claim or priority statement accompanies this entry."},"R03":{"label":"R03","tag":"Unnamed topic","owner":"gpt","state":"internal","file":null,"masked":true,"links":[],"note":"Only the position, recorded assistance and current status are shown. No mathematical claim or priority statement accompanies this entry."},"R04":{"label":"R04","tag":"Unnamed topic","owner":"gpt","state":"internal","file":null,"masked":true,"links":[],"note":"Only the position, recorded assistance and current status are shown. No mathematical claim or priority statement accompanies this entry."},"R05":{"label":"R05","tag":"Unnamed topic","owner":"gpt","state":"internal","file":null,"masked":true,"links":[],"note":"Only the position, recorded assistance and current status are shown. No mathematical claim or priority statement accompanies this entry."},"R06":{"label":"R06","tag":"Unnamed topic","owner":"gpt","state":"internal","file":null,"masked":true,"links":[],"note":"Only the position, recorded assistance and current status are shown. No mathematical claim or priority statement accompanies this entry."},"R07":{"label":"R07","tag":"Unnamed topic","owner":"gpt","state":"internal","file":null,"masked":true,"links":[],"note":"Only the position, recorded assistance and current status are shown. No mathematical claim or priority statement accompanies this entry."},"R08":{"label":"R08","tag":"Unnamed topic","owner":"gpt","state":"internal","file":null,"masked":true,"links":[],"note":"Only the position, recorded assistance and current status are shown. No mathematical claim or priority statement accompanies this entry."},"R09":{"label":"R09","tag":"Unnamed topic","owner":"gpt","state":"internal","file":null,"masked":true,"links":[],"note":"Only the position, recorded assistance and current status are shown. No mathematical claim or priority statement accompanies this entry."}},"charts":[{"id":"main","focus":"lists","edges":[["translation","lists","method","A single translation orbit can be blocked once more seats are left unused.","https://github.com/zh3nggg/match-combinatorics/blob/88158d275ac978611c6fd7861fa903926b7f3ef4/projects/cyclic-assignments/signed-counts.md?plain=1#L17-L19"],["interpolation","sign","proof","With one hole the coefficient has a signed combinatorial interpretation.","https://github.com/zh3nggg/match-combinatorics/blob/88158d275ac978611c6fd7861fa903926b7f3ef4/projects/cyclic-assignments/signed-counts.md?plain=1#L132-L165"],["sign","cycles","proof","Labelled injections are counted using the same sine columns.","https://github.com/zh3nggg/match-combinatorics/blob/88158d275ac978611c6fd7861fa903926b7f3ef4/projects/cyclic-assignments/signed-counts.md?plain=1#L167-L190"],["cycles","precision","proof","Cycle contributions control the denominators at the chosen prime.","https://github.com/zh3nggg/match-combinatorics/blob/88158d275ac978611c6fd7861fa903926b7f3ef4/projects/cyclic-assignments/signed-counts.md?plain=1#L190-L222"],["digit","precision","proof","The width argument sharpens the basic valuation bound.","https://github.com/zh3nggg/match-combinatorics/blob/88158d275ac978611c6fd7861fa903926b7f3ef4/projects/cyclic-assignments/signed-counts.md?plain=1#L223-L263"],["cycles","digit","proof","The expansion isolates the terms that can affect the next digit.","https://github.com/zh3nggg/match-combinatorics/blob/88158d275ac978611c6fd7861fa903926b7f3ef4/projects/cyclic-assignments/signed-counts.md?plain=1#L212-L253"],["necessity","lists","proof","The divisor tests are forced by explicit lists.","https://github.com/zh3nggg/match-combinatorics/blob/88158d275ac978611c6fd7861fa903926b7f3ef4/projects/cyclic-assignments/signed-counts.md?plain=1#L276-L288"],["frequencies","roots","proof","Two different ratios give independent equations after the deletions.","https://github.com/zh3nggg/match-combinatorics/blob/88158d275ac978611c6fd7861fa903926b7f3ef4/projects/cyclic-assignments/signed-counts.md?plain=1#L323-L359"],["roots","lists","proof","Sufficiency follows by finding a nonzero coefficient.","https://github.com/zh3nggg/match-combinatorics/blob/88158d275ac978611c6fd7861fa903926b7f3ef4/projects/cyclic-assignments/signed-counts.md?plain=1#L323-L359"],["interpolation","lists","proof","A common nonvanishing coefficient works on every product of admissible lists.","https://github.com/zh3nggg/match-combinatorics/blob/88158d275ac978611c6fd7861fa903926b7f3ef4/projects/cyclic-assignments/signed-counts.md?plain=1#L265-L274"],["sign","marked","proof","Tracking one pair refines the signed enumeration by its initial vertex.","https://github.com/zh3nggg/match-combinatorics/blob/88158d275ac978611c6fd7861fa903926b7f3ef4/projects/cyclic-assignments/signed-counts.md?plain=1#L391-L434"],["marked","many","method","Keeping more frequencies out of the product leads to a degree test.","https://github.com/zh3nggg/match-combinatorics/blob/88158d275ac978611c6fd7861fa903926b7f3ef4/projects/cyclic-assignments/signed-counts.md?plain=1#L441-L453"],["interpolation","many","proof","The width condition proves the coefficient is nonzero.","https://github.com/zh3nggg/match-combinatorics/blob/88158d275ac978611c6fd7861fa903926b7f3ef4/projects/cyclic-assignments/signed-counts.md?plain=1#L441-L453"],["interpolation","count","proof","Reducing on the product grid also bounds the number of successes.","https://github.com/zh3nggg/match-combinatorics/blob/88158d275ac978611c6fd7861fa903926b7f3ef4/projects/cyclic-assignments/signed-counts.md?plain=1#L473-L498"],["precision","count","proof","A known nonzero signed count bounds the number of unsigned packings.","https://github.com/zh3nggg/match-combinatorics/blob/88158d275ac978611c6fd7861fa903926b7f3ef4/projects/cyclic-assignments/signed-counts.md?plain=1#L457-L471"],["translation","count","proof","Each orbit of solutions contributes at least one permitted translate.","https://github.com/zh3nggg/match-combinatorics/blob/88158d275ac978611c6fd7861fa903926b7f3ef4/projects/cyclic-assignments/signed-counts.md?plain=1#L457-L471"],["marked","cancellation","method","A position can be forced even in an example with total count zero after signs.","https://github.com/zh3nggg/match-combinatorics/blob/88158d275ac978611c6fd7861fa903926b7f3ef4/projects/cyclic-assignments/signed-counts.md?plain=1#L424-L439"],["cancellation","sign","method","A vanishing signed count alone does not exclude solutions.","https://github.com/zh3nggg/match-combinatorics/blob/88158d275ac978611c6fd7861fa903926b7f3ef4/projects/cyclic-assignments/signed-counts.md?plain=1#L500-L521"],["R05","R07","context","Direction of a recorded connection. Its mathematical content is withheld."],["R07","R02","context","Direction of a recorded connection. Its mathematical content is withheld."],["R02","R04","context","Direction of a recorded connection. Its mathematical content is withheld."],["R04","R03","context","Direction of a recorded connection. Its mathematical content is withheld."],["R03","R06","context","Direction of a recorded connection. Its mathematical content is withheld."],["R06","R09","context","Direction of a recorded connection. Its mathematical content is withheld."],["R09","R08","context","Direction of a recorded connection. Its mathematical content is withheld."],["R03","R01","context","Direction of a recorded connection. Its mathematical content is withheld."],["R03","lists","context","Direction of a recorded connection. Its mathematical content is withheld."],["R01","lists","context","Direction of a recorded connection. Its mathematical content is withheld."]]}],"files":{},"inventory":{"modules":0,"direct":0,"internal":0,"external":0,"anonymous":0,"relations":0,"topics":9,"connections":10},"expanded":{},"positions":{"topics":{"R01":[-0.23644,-0.87621,-0.30575],"R02":[-1.31474,0.22226,-0.51045],"R03":[-0.52833,-0.50031,-0.15961],"R04":[-0.98404,-0.19255,-0.3843],"R05":[-1.56336,1.10927,-0.11958],"R06":[-0.81379,-0.70735,0.32304],"R07":[-1.49285,0.70732,-0.41848],"R08":[-1.01832,-0.82229,1.33971],"R09":[-0.9417,-0.78138,0.8311],"cancellation":[0.46303,1.10972,0.47088],"count":[0.9373,-0.21077,0.06625],"cycles":[1.20128,0.5984,0.20657],"digit":[1.69184,0.52752,0.0753],"frequencies":[0.16273,0.00686,-1.40933],"interpolation":[0.41334,0.02886,0.12649],"lists":[0.11611,-0.44751,-0.32977],"many":[0.20479,0.21533,0.63607],"marked":[0.31309,0.71875,0.7312],"necessity":[0.29849,-0.89028,-0.68436],"precision":[1.38932,0.12172,0.09673],"roots":[0.13196,-0.20221,-0.91088],"sign":[0.62812,0.60896,0.31488],"translation":[0.64362,-0.60367,-0.13916]},"code":{}},"overview":{},"detailed":{},"labels":{"groups":[],"modules":[]}}}</script>
+<script>// An interactive 3D graph. The camera, layout, adjacency and filters are separate.
+// The host supplies labels, navigation and links. The renderer makes no requests.
+let disposeSpace=()=>{}
+let savedSpace=null
+const spatialModes=['map','lean']
+const stateKeys=['published','review','working','candidate','reference','internal']
+const ink=['#58e2bb','#ffbd5b','#68b9ff','#ebafff','#b7c8d6','#f5a296']
+const mark={claude:'◆',gpt:'●',lab:'□',lib:'⬡',open:'△'}
+const statusLabel=st=>ui.status[stateKeys.indexOf(st)]
+const colour=st=>ink[stateKeys.indexOf(st)]
+const stateBadge=st=>`<span class="statePill ${st}">${e(statusLabel(st))}</span>`
+const identity=k=>`<span class="provenance"><i aria-hidden="true">${mark[k]}</i> ${e(who[k])}</span>`
+function space(c,remember=false){
+ const isCode=mode==='lean'
+ const {charts,concepts,files,positions}=d.graph
+ const initial=charts.find(g=>g.id===mapKey)||charts[0]
+ const data=isCode?files:concepts
+ const layout=isCode?positions.code:positions.topics
+ const label=k=>isCode?data[k].symbol:data[k].label
+ const all=Object.keys(layout)
+ const inv=d.graph.inventory
+ const hasMasks=!!inv&&(isCode?inv.anonymous>0:inv.topics>0), grouped=!!inv&&!!data[d.graph.labels.groups[0]]
+ const nonPublic=k=>data[k]?.masked
+ let masks=true
+ const arcs=isCode?all.flatMap(b=>data[b].deps.map(a=>[a,b,nonPublic(b)?'context':'proof',nonPublic(b)?ui.context:ui.direct])):charts.flatMap(v=>v.edges)
+ let chosen=isCode?(Object.hasOwn(data,leanKey)?leanKey:defaultLean):(Object.hasOwn(data,focusNode)?focusNode:initial.focus)
+ const history=[],touches=new Map()
+ const graph=Object.fromEntries(all.map(k=>[k,new Set()]))
+ for(const [a,b] of arcs){graph[a].add(b);graph[b].add(a)}
+ const pointName=k=>isCode?k:label(k)
+ const camera={yaw:0,pitch:0,magnify:1,tx:0,ty:0,centre:[0,0,0]}
+ const pos=structuredClone(layout)
+ const present=stateKeys.filter(s=>all.some(k=>data[k].state===s))
+ const visible=new Set(present)
+ let scope=0,labels=1,showState=false,hovered='',prev=null,boxes=[],hits=[],frame=0,alive=true,allKinds=new Set(['proof','method','idea','context'])
+ if(remember&&savedSpace&&savedSpace.kind===mode){
+   if(data[savedSpace.anchor])chosen=savedSpace.anchor
+   Object.assign(camera,savedSpace.camera);scope=savedSpace.scope
+   labels=savedSpace.labels;showState=savedSpace.showState
+   for(const k in savedSpace.pos)if(pos[k])pos[k]=savedSpace.pos[k]
+ }
+ let width=0,height=0,ratio=1,startPinch=0
+ const extButton=(t,v,attr='')=>`<button type="button" data-cmd="${v}" ${attr}>${t}</button>`
+ const called=Object.values(files).filter(f=>f.owner!=='lib').length
+ const autocomplete=all.slice().sort((a,b)=>pointName(a).localeCompare(pointName(b))).map(k=>`<option value="${e(pointName(k))}"></option>`).join('')
+ const keyStates=isCode?present:stateKeys.filter((s,i)=>i<4||present.includes(s))
+ const colourKey=keyStates.map(st=>{
+   const n=all.filter(k=>data[k].state===st).length
+   return `<button data-state="${st}" ${n?'':'disabled'} aria-pressed="${n>0}" style="--state:${colour(st)}">${e(statusLabel(st))} <small>${n}</small></button>`
+ }).join('')
+ const byline=Object.keys(mark).filter(t=>all.some(k=>data[k].owner===t)).map(k=>identity(k)).join('')
+ const modes3=['all','one','two','up','down'].slice(0,isCode?5:3)
+ const maskControls=hasMasks?extButton(ui.masked,'masked','aria-pressed="true"')+(isCode?extButton(grouped?ui.expandUnits:ui.groupUnits,'grouping'):''):''
+ const modeButtons=modes3.map((key,i)=>extButton(ui.group[i],key,`aria-pressed="${i===scope}" title="${e(ui.paths[i])}"`)).join('')
+ const area=`<section class="cosmos" id="cosmos">
+ <div class="spacebar"><div class="switcher"><button aria-pressed="${!isCode}" data-route="map/main">${ui.research}</button>${defaultLean?`<button aria-pressed="${isCode}" data-route="lean/${e(isCode?chosen:concepts[chosen].file||defaultLean)}">${ui.imports}</button>`:''}</div>
+ <div class="locate"><input id="findNode" list="nodeNames" placeholder="${e(ui.lookup[+isCode])}" aria-label="${ui.locate}" autocomplete="off"><datalist id="nodeNames">${autocomplete}</datalist>${extButton(ui.locate,'find')}</div>
+ ${extButton(ui.open,'expand',`aria-pressed="false" title="${e(ui.exitHint)}"`)}</div>
+ <div class="spacegrid">
+ <div class="sky"><div class="tools3"><div class="stats3" aria-live="polite"></div><div class="cluster">${modeButtons}</div></div>
+ <div class="orbit"><canvas id="universe" tabindex="0" role="application" aria-label="${ui.keys}"></canvas>
+ <div class="spaceops">${extButton('＋','inc',`aria-label="${ui.plus}" title="${ui.plus}"`)}${extButton('−','dec',`aria-label="${ui.minus}" title="${ui.minus}"`)}${extButton('◎','centre',`aria-label="${ui.centre}" title="${ui.centre}"`)}${extButton('↶','reset',`aria-label="${ui.reset}" title="${ui.reset}"`)}</div>
+ <output class="readout" hidden></output></div>
+ <div class="spacekey">
+ <div class="colourKey" role="group" aria-label="${ui.legendTitle}" title="${ui.legendTitle}"><span class="keytitle">${ui.statusKey}</span>${colourKey}</div>
+ <div class="shapeKey"><span class="keytitle">${ui.authorKey}</span>${byline}<span class="sep3"></span>
+ ${(isCode?(hasMasks?['proof','context']:['proof']):(hasMasks?['proof','method','idea','context']:['proof','method','idea'])).map(k=>`<button class="edge3 ${k}" data-kind="${k}" aria-pressed="true">${isCode&&k==='proof'?ui.imported:kinds[k]}</button>`).join('')}</div>
+ </div></div>
+ <section class="inspector" id="inspect" aria-label="${ui.inView}"></section>
+ </div>
+ <div class="help3"><span>${ui.help}</span>${maskControls}${extButton(ui.tagToggle,'states',`aria-pressed="${showState}"`)}${extButton(ui.captions[labels],'labels')}${extButton(ui.reset,'reset')}${spaceFoot(initial)}</div>
+ <div class="explain3">${hasMasks?inventoryText(isCode,inv):(isCode?ui.codeCount+called+ui.codeDesc.replace('{n}',all.length-called):ui.graphDesc)} ${ui.pin} ${ui.credits} ${creditLink()}</div>
+ </section>`
+ c.innerHTML=area
+ const host=get("cosmos"),canvas=get("universe"),ctx=canvas.getContext('2d')
+ const inspector=get('inspect'),status=host.querySelector('.stats3'),input=get('findNode')
+ const readout=host.querySelector('.readout')
+ const enabled=k=>visible.has(data[k].state)&&(masks||!nonPublic(k))
+ const passes=([a,b,t])=>enabled(a)&&enabled(b)&&allKinds.has(t)
+ const incident=k=>arcs.filter(q=>(q[0]===k||q[1]===k)&&passes(q))
+ function describe(){
+   const f=data[chosen],related=incident(chosen)
+   const jump=(k,ref,explain,url)=>`<div class="relation"><button data-entry="${e(k)}" class="adjacent"><strong><i class="glyph" style="color:${colour(data[k].state)}" aria-hidden="true">${mark[data[k].owner]}</i><span>${e(pointName(k))}</span></strong><span>${stateBadge(data[k].state)} ${identity(data[k].owner)} ${!isCode?`<b class="kindName">${e(kinds[ref])}</b>`:''}</span><span>${e(explain)}</span></button>${url?links([[ui.edgeSource,url]]):''}</div>`
+   const rel=(inward,title)=>{
+     const vals=related.filter(([a,b])=>(inward?b:a)===chosen)
+     if(!vals.length)return ''
+     return `<div class="around"><h4>${title}<span>${vals.length}</span></h4>`+vals.map(([a,b,t,msg,url])=>jump(inward?a:b,t,isCode?'':msg,url)).join('')+'</div>'
+   }
+   const other=isCode?Object.entries(concepts).filter(([,n])=>n.file===chosen||n.extras?.includes(chosen)||f.members?.includes(n.file)).map(([z])=>mapBtn(z,concepts[z].label)).join(""):''
+   const doc=f.masked?[]:isCode?[[f.owner==='lib'?ui.mathSource:ui.source,f.path]]:f.links.length?f.links:f.file?[[ui.fallback,files[f.file].path]]:[]
+   const text=isCode&&f.masked?maskText(f):isCode?f.owner==='lib'?ui.mathNote:f.defs.slice(0,7).join(' · ')||ui.empty:f.note
+   const info=isCode?f.scope:f.tag
+   const goBack=history.length?extButton(ui.back,'back'):''
+   inspector.innerHTML=`<div class="row">${stateBadge(f.state)}${identity(f.owner)}${goBack}</div>
+   <h2 tabindex="-1">${e(pointName(chosen))}</h2><div class="fidelity">${e(info)}</div><p>${e(text)}</p><div class="act">${f.item?`<button class="solid" data-select="${f.item}">${ui.whole} →</button>`:''}${!isCode&&f.file?`<button class="jump" data-route="lean/${e(f.file)}">${ui.trace}</button>`:''}${other}${isCode&&f.masked?extButton(grouped?ui.expandUnits:ui.groupUnits,'grouping','class="jump"'):''}</div>
+   ${links(doc)}${rel(true,isCode&&!f.masked?ui.codeIn:ui.thingsIn)}${rel(false,isCode&&!f.masked?ui.codeOut:ui.thingsOut)}`
+   inspector.scrollTop=0
+   host.querySelectorAll('.cluster button').forEach((el,i)=>el.setAttribute('aria-pressed',String(i===scope)))
+   host.querySelectorAll('[data-state]').forEach(el=>el.setAttribute('aria-pressed',String(visible.has(el.dataset.state))))
+   if(defaultLean)host.querySelector('.switcher button:nth-child(2)').dataset.route="lean/"+(isCode?chosen:f.file||defaultLean)
+   host.querySelector('.switcher button:first-child').dataset.route=reverseRoute(chosen,isCode)
+ }
+ function matrix(){
+   const co=Math.cos(camera.yaw),so=Math.sin(camera.yaw),cp=Math.cos(camera.pitch),sp=Math.sin(camera.pitch)
+   return [[co,0,so],[so*sp,cp,-sp*co],[-so*cp,sp,co*cp]]
+ }
+ function project(v,m){
+   const [x,y,z]=v.map((q,j)=>q-camera.centre[j])
+   const [a,b,c]=m.map(([h,i,j])=>h*x+i*y+j*z)
+   const depth=6.9/Math.max(2.1,6.9-c),s=Math.min(width/3.65,height/2.5)*depth*camera.magnify
+   return {x:width/2+camera.tx+a*s,y:height/2+camera.ty+b*s,z:c,s,depth}
+ }
+ function available(){
+   if(scope===0)return new Set(all.filter(enabled))
+   let set=new Set([chosen])
+   const steps=scope<3?scope:all.length
+   for(let j=0;j<steps;j++){
+     let next=new Set(set)
+     for(const [a,b,t] of arcs)if(passes([a,b,t])){
+       if(scope!==3&&set.has(a))next.add(b)
+       if(scope!==4&&set.has(b))next.add(a)
+     }
+     if(set.size===next.size)break
+     set=next
+   }
+   return set
+ }
+ function paint(){
+   if(!alive||!width||!height)return
+   const m=matrix(),vis=available()
+   const focus=hovered||chosen,near=new Set(incident(focus).flatMap(([a,b])=>[a,b]))
+   const coords=Object.fromEntries([...vis].map(k=>{
+     const q=project(pos[k],m)
+     const rad=(isCode?3.2:width<580?4.7:5.7)+Math.min(3,Math.log2(graph[k].size+1)*.92)
+     return [k,{...q,k,hot:k===focus,near:near.has(k),r:(k===focus||k===chosen?rad+3:rad)*Math.max(.75,Math.min(1.38,q.depth))}]
+   }))
+   hits=Object.values(coords).sort((a,b)=>a.z-b.z)
+   const shown=arcs.filter(([a,b,t])=>vis.has(a)&&vis.has(b)&&allKinds.has(t))
+   const counts=hasMasks?inventoryStats(isCode,vis,shown,data,grouped):vis.size+(isCode?ui.units:ui.nodes)+'  ·  '+shown.length+ui.edges
+   if(status.textContent!==counts)status.textContent=counts
+   readout.hidden=!hovered
+   if(hovered){
+     readout.textContent=pointName(hovered)+'   ·   '+statusLabel(data[hovered].state)+'   ·   '+who[data[hovered].owner]
+     readout.style.borderLeftColor=colour(data[hovered].state)
+   }
+   ctx.setTransform(ratio,0,0,ratio,0,0)
+   ctx.clearRect(0,0,width,height)
+   function arrow(x,y,dx,dy,size,color){
+     const n=Math.hypot(dx,dy)||1,ux=dx*size/n,uy=dy*size/n
+     ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(x-ux+uy*.46,y-uy-ux*.46);ctx.lineTo(x-ux-uy*.46,y-uy+ux*.46);ctx.closePath();ctx.fillStyle=color;ctx.fill()
+   }
+   const layer=([a,b])=>a===focus||b===focus?1:0
+   for(const edge of shown.sort((a,b)=>layer(a)-layer(b))){
+     const [a,b,t]=edge,p=coords[a],q=coords[b],highlight=layer(edge)
+     const dx=q.x-p.x,dy=q.y-p.y,l=Math.hypot(dx,dy)||1
+     if(l<p.r+q.r+6)continue
+     const bend=Math.min(18,l*.06),cx=(p.x+q.x)/2-dy/l*bend,cy=(p.y+q.y)/2+dx/l*bend
+     const da=Math.hypot(cx-p.x,cy-p.y),db=Math.hypot(cx-q.x,cy-q.y)
+     const x1=p.x+(p.r+2)*(cx-p.x)/da,y1=p.y+(p.r+2)*(cy-p.y)/da
+     const x2=q.x+(q.r+3)*(cx-q.x)/db,y2=q.y+(q.r+3)*(cy-q.y)/db
+     const shade=highlight?(a===focus?'#93e7fb':'#fff3cf'):(t==='context'?'#c3a9d8':t==='idea'?'#9caed0':'#97bbca')
+     ctx.globalAlpha=highlight?.96:Math.min(.7,(isCode?.28:weak(.5))*(p.depth+q.depth)/2)
+     ctx.lineWidth=highlight?2.45:isCode?.85:1.55;ctx.strokeStyle=shade
+     ctx.setLineDash(t==='proof'?[]:t==='method'?[7,5]:t==='context'?[7,4,1.4,4]:[1.4,5]);ctx.lineCap='round'
+     ctx.beginPath();ctx.moveTo(x1,y1);ctx.quadraticCurveTo(cx,cy,x2,y2);ctx.stroke();ctx.setLineDash([])
+     const head=Math.min((l-p.r-q.r)*.35,highlight?10:isCode?5:7)
+     arrow(x2,y2,x2-cx,y2-cy,head,shade)
+
+   }
+   function weak(a){return hovered?a*.49:a}
+   for(const p of hits){
+     const {x,y,k,r}=p,owner=data[k].owner,color=colour(data[k].state)
+     if(x<-20||y<-20||x>width+20||y>height+20)continue
+     ctx.globalAlpha=p.hot||p.near||k===chosen?1:Math.max(.42,Math.min(1,weak(.84)*p.depth))
+     if(p.hot||k===chosen||p.near){
+       ctx.fillStyle=color+'23';ctx.beginPath();ctx.arc(x,y,r+(p.hot||k===chosen?9:5),0,Math.PI*2);ctx.fill()
+     }
+     if(k===chosen||p.hot){ctx.strokeStyle='#fcfffc';ctx.lineWidth=1.6;ctx.beginPath();ctx.arc(x,y,r+4.4,0,Math.PI*2);ctx.stroke()}
+     const grad=ctx.createRadialGradient(x-.32*r,y-.38*r,r*.12,x,y,r*1.1)
+     grad.addColorStop(0,'#fbfff4');grad.addColorStop(.38,color);grad.addColorStop(1,color+'99')
+     ctx.fillStyle=grad;ctx.strokeStyle=color;ctx.lineWidth=1.3;ctx.beginPath()
+     if(owner==='claude'){ctx.moveTo(x,y-r*1.18);ctx.lineTo(x+r*1.08,y);ctx.lineTo(x,y+r*1.18);ctx.lineTo(x-r*1.08,y);ctx.closePath()}
+     else if(owner==='lab')ctx.rect(x-r*.86,y-r*.86,r*1.72,r*1.72)
+     else if(owner==='lib'||owner==='open'){
+       const sides=owner==='lib'?6:3,rr=owner==='open'?r*1.29:r*1.04
+       for(let j=0;j<sides;j++){
+         const a=j*Math.PI*2/sides-Math.PI/2
+         ctx[j?'lineTo':'moveTo'](x+rr*Math.cos(a),y+rr*Math.sin(a))
+       }
+       ctx.closePath()
+     }else ctx.arc(x,y,r,0,Math.PI*2)
+     if(owner!=='lab'&&owner!=='lib'&&owner!=='open')ctx.fill()
+     else{ctx.fillStyle=color+'2f';ctx.fill();ctx.lineWidth=owner==='open'?2.4:1.75}
+     ctx.stroke()
+   }
+   ctx.globalAlpha=1
+   // Place readable labels in camera space. A hidden label is restored on hover or selection.
+   boxes=[]
+   const priority=p=>p.hot?6000:p.k===chosen?5000:p.near?2500:(data[p.k].item?800:0)+graph[p.k].size*10+p.z
+   const candidates=hits.slice().sort((a,b)=>priority(b)-priority(a))
+   for(const p of candidates){
+     const {x,y,k,r}=p,important=p.hot||k===chosen||p.near
+     if(x<0||y<0||x>width||y>height)continue
+     if(!important&&labels===0)continue
+     if(!important&&labels===1&&nonPublic(k)&&isCode&&!showState&&vis.size>18)continue
+     if(!important&&labels===1&&isCode&&graph[k].size<4&&vis.size>38)continue
+     const size=important?(width<570?12.5:14):width<580?11:isCode?11.8:13
+     ctx.font=(important?'600 ':'500 ')+size+'px "Segoe UI","Microsoft YaHei UI",sans-serif'
+     const caption=label(k)+(showState?' · '+statusLabel(data[k].state):''),w=Math.ceil(ctx.measureText(caption).width)+10,h=size+9,gap=r+(k===chosen||p.hot?9:5)
+     const placements=[[x-w/2,y-gap-h],[x+gap,y-h/2],[x-w/2,y+gap],[x-gap-w,y-h/2],[x-gap-w+4,y-gap-h+2],[x+gap-4,y-gap-h+2]]
+     let pick=null,best=Infinity
+     for(const [u,v] of placements){
+       if(u<3||v<4||u+w>width-3||v+h>height-2)continue
+       if(u+w>width-(width<585?36:50)&&v<height/2+74&&v+h>height/2-74)continue
+       if(u+w>width-80&&v+h>height-82&&width>520)continue
+       const overlap=(x1,y1,x2,y2)=>x1<u+w+2&&u<x2+2&&y1<v+h+2&&v<y2+2
+       let penalty=0
+       for(const b of boxes)if(overlap(b.x,b.y,b.x+b.w,b.y+b.h))penalty+=140
+       for(const other of hits)if(other.k!==k&&overlap(other.x-other.r,other.y-other.r,other.x+other.r,other.y+other.r))penalty+=80
+       for(const [a,b] of shown){
+          const q=coords[a],z=coords[b],vx=z.x-q.x,vy=z.y-q.y,l2=vx*vx+vy*vy||1
+          const t=Math.max(0,Math.min(1,((u+w/2-q.x)*vx+(v+h/2-q.y)*vy)/l2))
+          if(overlap(q.x+t*vx-1,q.y+t*vy-1,q.x+t*vx+1,q.y+t*vy+1))penalty+=a===focus||b===focus?9:2
+       }
+       if(penalty<best){best=penalty;pick={x:u,y:v,w,h,k}}
+       if(!penalty)break
+     }
+     if(!pick&&(p.hot||k===chosen)&&w<=width-14){
+       pick={x:Math.min(width-w-7,Math.max(7,x-w/2)),y:Math.min(height-h-6,Math.max(6,y<height/2?y+gap:y-gap-h)),w,h,k}
+     }
+     if(!pick||best>=80&&!p.hot&&k!==chosen)continue
+     const {x:u,y:v}=pick
+     boxes.push(pick)
+     ctx.globalAlpha=important?1:weak(.96)
+     ctx.fillStyle=p.hot||k===chosen?'#f0fcf8':'#102636ee'
+     ctx.beginPath();ctx.roundRect(u,v,w,h,4);ctx.fill()
+     ctx.fillStyle=p.hot||k===chosen?'#102b32':important?'#ffffff':'#e0e9ed'
+     ctx.textBaseline='middle';ctx.fillText(caption,u+5,v+h/2+.5)
+   }
+   ctx.globalAlpha=1
+   if(width>520){
+     const x=width-41,y=height-40
+     ctx.font='10px "Segoe UI"';ctx.textBaseline='middle'
+     for(let j=0;j<3;j++){
+       const col=['#89adca','#86d1bc','#deac83'][j],a=m[0][j],b=m[1][j]
+       ctx.strokeStyle=ctx.fillStyle=col;ctx.lineWidth=1.2;ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(x+a*20,y+b*20);ctx.stroke()
+       if(Math.hypot(a,b)>.36)ctx.fillText(['x','y','z'][j],x+a*26-2,y+b*26)
+       else {ctx.beginPath();ctx.arc(x+a*20,y+b*20,2.7,0,Math.PI*2);ctx.fill()}
+     }
+   }
+ }
+
+ function redraw(){
+   if(alive&&!frame)frame=requestAnimationFrame(()=>{frame=0;paint()})
+ }
+ function size(){
+   width=canvas.clientWidth;height=canvas.clientHeight
+   ratio=Math.min(2,window.devicePixelRatio||1)
+   if(canvas.width!==Math.round(width*ratio)||canvas.height!==Math.round(height*ratio)){
+     canvas.width=Math.round(width*ratio);canvas.height=Math.round(height*ratio)
+   }
+   redraw()
+ }
+ const observer=new ResizeObserver(()=>{const old=width;size();if(old&&Math.abs(width-old)>30)fit(false)})
+ observer.observe(canvas)
+ function fit(local=false){
+   const list=Array.from(available())
+   if(!list.length)return
+   const c0=local?pos[chosen]:[0,1,2].map(j=>list.reduce((s,k)=>s+pos[k][j],0)/list.length)
+   const m=matrix()
+   Object.assign(camera,{centre:c0.slice(),tx:0,ty:0,magnify:1})
+   const qs=list.map(k=>project(pos[k],m))
+   const xs=qs.map(q=>q.x-width/2),ys=qs.map(q=>q.y-height/2)
+   const midX=(Math.min(...xs)+Math.max(...xs))/2,midY=(Math.min(...ys)+Math.max(...ys))/2
+   const xx=Math.max(.5,(Math.max(...xs)-Math.min(...xs))/2),yy=Math.max(.5,(Math.max(...ys)-Math.min(...ys))/2)
+   camera.magnify=Math.max(.15,Math.min(7,(width*.5-Math.min(width*.13,66))/xx,(height*.5-39)/yy))
+   camera.tx=-midX*camera.magnify;camera.ty=-midY*camera.magnify
+   redraw()
+ }
+ function centre(){
+   camera.centre=pos[chosen].slice()
+   camera.tx=camera.ty=0
+   redraw()
+ }
+ function choose(k,entry=true,move=false){
+   if(!Object.hasOwn(data,k))return
+   if(entry&&k!==chosen)history.push(chosen)
+   chosen=k;hovered=''
+   visible.add(data[k].state)
+   if(nonPublic(k)&&!masks){masks=true;host.querySelector('[data-cmd=masked]')?.setAttribute('aria-pressed','true')}
+   if(isCode)leanKey=chosen;else {focusNode=chosen;mapKey=locate(chosen)?.id||'main'}
+   const route=spaceRoute(k,isCode,mapKey)
+   try{window.history.replaceState(null,'',route)}catch{}
+   if(scope)fit(false)
+   else if(move){
+     const q=project(pos[k],matrix())
+     if(q.x<60||q.y<36||q.x>width-60||q.y>height-36)centre()
+   }
+   describe();redraw()
+ }
+ function zoom(mult,px=width/2,py=height/2){
+   const s=camera.magnify,v=Math.max(.16,Math.min(24,s*mult))
+   camera.tx=(camera.tx+width/2-px)*v/s+px-width/2
+   camera.ty=(camera.ty+height/2-py)*v/s+py-height/2
+   camera.magnify=v;redraw()
+ }
+ function position(ev){
+   const b=canvas.getBoundingClientRect()
+   return {x:ev.clientX-b.left,y:ev.clientY-b.top}
+ }
+ function hit(p){
+   for(const a of hits.slice().reverse())if(Math.hypot(p.x-a.x,p.y-a.y)<a.r+5)return a.k
+   for(const a of boxes)if(p.x>=a.x&&p.x<=a.x+a.w&&p.y>=a.y&&p.y<=a.y+a.h)return a.k
+   return ''
+ }
+ function pinchDistance(){
+   const [a,b]=Array.from(touches.values())
+   return a&&b?Math.max(1,Math.hypot(a.x-b.x,a.y-b.y)):0
+ }
+ function rotate(x,y){camera.yaw+=x;camera.pitch+=y;redraw()}
+ canvas.addEventListener('pointerdown',ev=>{
+   if(ev.button!==0&&ev.button!==1&&ev.button!==2)return
+   const p=position(ev)
+   canvas.focus({preventScroll:true});canvas.setPointerCapture(ev.pointerId)
+   touches.set(ev.pointerId,p)
+   if(touches.size>=2){startPinch=pinchDistance();prev=null;return}
+   prev={...p,key:hit(p),pan:ev.shiftKey||ev.button!==0,slip:0}
+   canvas.style.cursor='grabbing'
+ })
+ canvas.addEventListener('pointermove',ev=>{
+   const p=position(ev)
+   if(touches.has(ev.pointerId))touches.set(ev.pointerId,p)
+   if(touches.size>1){
+     const n=pinchDistance()
+     if(startPinch>0)zoom(n/startPinch)
+     startPinch=n;return
+   }
+   if(!prev){
+     if(touches.size)return
+     const z=hit(p)
+     if(z!==hovered){hovered=z;canvas.style.cursor=z?'pointer':'grab';redraw()}
+     return
+   }
+   const dx=p.x-prev.x,dy=p.y-prev.y
+   prev.x=p.x;prev.y=p.y;prev.slip+=Math.hypot(dx,dy)
+   if(prev.slip<4)return
+   if(prev.pan){camera.tx+=dx;camera.ty+=dy}
+   else if(prev.key){
+     const m=matrix(),v=pos[prev.key],s=project(v,m).s
+     for(let i=0;i<3;i++)v[i]+=(dx*m[0][i]+dy*m[1][i])/s
+   }else{hovered='';rotate(dx*.008,-dy*.008)}
+   redraw()
+ })
+ function up(ev){
+   touches.delete(ev.pointerId)
+   if(ev.type==='pointerup'&&prev&&prev.slip<4&&prev.key)choose(prev.key)
+   prev=null;canvas.style.cursor='grab'
+   if(canvas.hasPointerCapture(ev.pointerId))canvas.releasePointerCapture(ev.pointerId)
+ }
+ canvas.addEventListener('pointerup',up)
+ canvas.addEventListener('pointercancel',up)
+ canvas.addEventListener('pointerleave',()=>{if(!prev){hovered='';redraw()}})
+ canvas.addEventListener('contextmenu',ev=>ev.preventDefault())
+ canvas.addEventListener('wheel',ev=>{ev.preventDefault();const p=position(ev);zoom(Math.exp(Math.max(-.35,Math.min(.35,-ev.deltaY*.0018))),p.x,p.y)},{passive:false})
+ const controls=()=>{
+   const q=input.value.trim().toLowerCase()
+   if(!q)return
+   const k=all.find(k=>pointName(k).toLowerCase()===q)||all.find(k=>[k,pointName(k),...(data[k].defs||[])].some(a=>a.toLowerCase().includes(q)))||all.find(k=>[who[data[k].owner],data[k].note||''].join(' ').toLowerCase().includes(q))
+   if(!k){status.textContent=ui.none;return}
+   input.value=pointName(k);choose(k,true,true)
+ }
+ input.addEventListener('keydown',ev=>{if(ev.key==='Enter')controls()})
+ input.onchange=()=>{if(all.some(k=>pointName(k)===input.value))controls()}
+ function reset(){
+   Object.assign(camera,{yaw:0,pitch:0,magnify:1,tx:0,ty:0,centre:[0,0,0]})
+   Object.assign(pos,structuredClone(layout));scope=0;hovered='';input.value=''
+   allKinds=new Set(['proof','method','idea','context'])
+   present.forEach(g=>visible.add(g))
+   masks=true
+   host.querySelector('[data-cmd=masked]')?.setAttribute('aria-pressed','true')
+   showState=false;labels=1
+   host.querySelector('[data-cmd=states]').setAttribute('aria-pressed','false')
+   host.querySelector('[data-cmd=labels]').textContent=ui.captions[1]
+   host.querySelectorAll('[data-kind]').forEach(x=>x.setAttribute('aria-pressed','true'))
+   fit();describe()
+ }
+ function expand(toggle){
+   host.classList.toggle('enlarged',toggle)
+   document.body.classList.toggle('immersion',toggle)
+   const b=host.querySelector('[data-cmd=expand]')
+   b.setAttribute('aria-pressed',String(toggle))
+   b.textContent=toggle?ui.exit:ui.open;size();fit(false)
+ }
+ host.addEventListener('click',ev=>{
+   const btn=ev.target.closest('button')
+   if(!btn)return
+   const {cmd,entry,kind,state}=btn.dataset
+   if(cmd==='grouping')return changeGrouping(chosen)
+   if(cmd==='masked'){
+     masks=!masks
+     btn.setAttribute('aria-pressed',String(masks))
+     if(!all.some(enabled))visible.add('published')
+     if(!enabled(chosen))choose(all.find(enabled))
+     hovered='';fit();describe();return
+   }
+   if(state){
+     if(!masks&&!all.some(k=>!nonPublic(k)&&data[k].state===state)){
+       masks=true;host.querySelector('[data-cmd=masked]').setAttribute('aria-pressed','true')
+     }
+     if(visible.has(state)){
+       if(visible.size===1||!all.some(k=>enabled(k)&&data[k].state!==state)){status.textContent=ui.allHidden;return}
+       visible.delete(state)
+     }else visible.add(state)
+     hovered=''
+     if(!enabled(chosen))choose(all.find(enabled))
+     fit(false);describe();return
+   }
+   if(cmd==='states'){showState=!showState;btn.setAttribute('aria-pressed',String(showState));redraw();return}
+   if(entry)return choose(entry,true,true)
+   if(kind){
+     if(allKinds.has(kind))allKinds.delete(kind);else allKinds.add(kind)
+     btn.setAttribute('aria-pressed',String(allKinds.has(kind)));describe();if(scope)fit(false);redraw();return
+   }
+   if(cmd==='reset')return reset()
+   if(cmd==='back'&&history.length)return choose(history.pop(),false,true)
+   if(cmd==='expand')return expand(!host.classList.contains('enlarged'))
+   if(cmd==='inc'||cmd==='dec')return zoom(cmd==='inc'?1.35:1/1.35)
+   if(cmd==='centre')return centre()
+   if(cmd==='find')return controls()
+   if(cmd==='labels'){labels=(labels+1)%3;btn.textContent=ui.captions[labels];redraw()}
+   if(modes3.includes(cmd)){
+     scope=modes3.indexOf(cmd)
+     fit(false);describe()
+   }
+ })
+ const esc=ev=>{if(ev.key==='Escape'&&host.classList.contains('enlarged'))expand(false)}
+ document.addEventListener('keydown',esc)
+ canvas.addEventListener('keydown',ev=>{
+   const actions={ArrowUp:()=>rotate(0,.15),ArrowDown:()=>rotate(0,-.15),ArrowLeft:()=>rotate(-.15,0),ArrowRight:()=>rotate(.15,0),'+':()=>zoom(1.25),'=':()=>zoom(1.25),'-':()=>zoom(.8),'r':reset,'R':reset,'f':centre,'F':centre}
+   if(Object.hasOwn(actions,ev.key)){ev.preventDefault();actions[ev.key]()}
+ })
+ function cleanup(){
+   alive=false;observer.disconnect();cancelAnimationFrame(frame)
+   document.removeEventListener('keydown',esc);document.body.classList.remove('immersion')
+   savedSpace={kind:isCode?'lean':'map',anchor:chosen,pos,scope,labels,showState,camera:{...camera}}
+ }
+ disposeSpace=cleanup
+ size()
+ if(!remember||!savedSpace||savedSpace.kind!==mode)fit(false)
+ describe();redraw()
+}
+'use strict'
+const get=id=>document.getElementById(id)
+const e=x=>String(x??"").replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;").replaceAll('"',"&quot;").replaceAll("'","&#39;")
+const d=JSON.parse(get('data').textContent)
+const who={claude:"Claude",gpt:"GPT",lib:"mathlib",open:"Open question",lab:"Earlier work"}
+const kinds={proof:"Proof",method:"Comparison",idea:"Question",context:"Undisclosed"}
+const ui={
+ "context":"Undisclosed connection",
+ "masked":"Unnamed points",
+ "expandUnits":"Expand groups",
+ "groupUnits":"Fold groups",
+  "status": [
+    "Published",
+    "Under review",
+    "In progress",
+    "Candidate",
+    "External",
+    "Unreleased"
+  ],
+  "legendTitle": "Colour shows status. Select to hide or restore a group.",
+  "group": [
+    "All",
+    "1 hop",
+    "2 hops",
+    "All inputs",
+    "Dependents"
+  ],
+  "research": "Research",
+  "imports": "Lean imports",
+  "paths": [
+    "Within the current graph",
+    "Only direct neighbours",
+    "Direct neighbours and their neighbours",
+    "Follow arrows backwards to all inputs",
+    "Follow arrows forwards to all dependent modules"
+  ],
+  "lookup": [
+    "Find a topic or contributor",
+    "Find a module or declaration"
+  ],
+  "locate": "Find",
+  "open": "Expand",
+  "exit": "Collapse",
+  "exitHint": "Enlarge the graph. Use Esc to return.",
+  "keys": "Interactive three-dimensional graph. Arrow keys rotate, plus and minus zoom, F centres, R resets. The adjacent list also supports keyboard navigation.",
+  "plus": "Zoom in",
+  "minus": "Zoom out",
+  "centre": "Centre on selection",
+  "reset": "Reset",
+  "imported": "Imports",
+  "statusKey": "Status",
+  "authorKey": "Source",
+  "direct": "Direct import",
+  "help": "Drag to rotate. Shift-drag to pan. Scroll or pinch to zoom. Drag a node to move it.",
+  "captions": [
+    "Near labels",
+    "Key labels",
+    "More labels"
+  ],
+  "tagToggle": "Show status",
+  "none": "No match",
+  "back": "← Back",
+  "whole": "Full result",
+  "trace": "Lean imports →",
+  "source": "Lean source",
+  "mathSource": "Pinned mathlib source",
+  "mathNote": "Direct library entry. Imports inside mathlib are outside this graph.",
+  "codeIn": "Direct imports",
+  "codeOut": "Imported by",
+  "thingsIn": "Incoming",
+  "thingsOut": "Outgoing",
+  "nodes": " nodes",
+  "units": " modules",
+  "edges": " edges",
+  "empty": "No labelled declarations",
+  "pin": "Spatial distance has no mathematical meaning.",
+  "fallback": "Read the argument",
+  "credits": "Shapes identify recorded AI assistance under the direction of zh3nggg.",
+  "allHidden": "Keep one group visible",
+  "codeDesc": " implementation modules and {n} direct mathlib entries. Each arrow goes from a dependency to the file importing it. This view does not trace uses of individual theorems.",
+  "graphDesc": "Solid arrows mark uses in an argument. Dashes connect methods or comparisons. Dotted arrows lead to questions. Select a node to see the evidence.",
+  "more": "How to read this map",
+  "edgeSource": "Source",
+  "codeCount": "Showing ",
+  "inView": "Selected",
+  "title": d.name
+}
+let mode, focusNode='', leanKey='', mapKey='main'
+const defaultLean=d.firstFile
+const locate=()=>d.graph.charts[0]
+const spaceFoot=()=>'<a href="#index" class="indexLink">Text index ↓</a>'
+const creditLink=()=>'<a href="#about">Read the key ↓</a>'
+const spaceRoute=(k,code)=>code?'#lean/'+k:'#research/'+k
+function reverseRoute(k,isCode){
+  if(!isCode)return 'map/'+k
+  const entries=Object.entries(d.graph.concepts)
+  const topic=entries.find(([,n])=>n.file===k)||entries.find(([,n])=>n.extras?.includes(k)||folded[k]?.members?.includes(n.file))
+  return 'map/'+(topic?.[0]||focusNode||d.start)
+}
+const mapBtn=(k,v)=>`<button class="jump" data-route="map/${e(k)}">${e(v)} →</button>`
+function links(items){
+ return `<div class="links">${items.map(([t,u])=>`<a href="${e(u)}" target="_blank" rel="noopener noreferrer">${e(t)} ↗</a>`).join('')}</div>`
+}
+const graph=get('viewer')
+let detail=false
+const folded=d.graph.files
+const detailed={...folded,...d.graph.expanded}
+for(const key of d.graph.labels.groups)delete detailed[key]
+const maskText=f=>f.members
+ ? f.members.length+' unnamed modules are folded into this group. Expand the groups to inspect their internal connections. The group is marked in progress if any member is still being developed.'
+ : 'Only an anonymous position in the module graph is shown. Library names and source identifiers are withheld. These links are outside the verified public import count.'
+function inventoryText(code,q){
+ if(!code)return ui.graphDesc+' '+q.topics+' unnamed points show '+q.connections+' connections to ongoing work.'
+ return q.internal+' published modules, '+q.external+' mathlib entries and '+q.direct+' direct imports. Arrows run from an imported module to the importing file.'+(q.anonymous?' The '+q.anonymous+' unlisted modules have separate counts.':'')
+}
+function inventoryStats(code,visible,edges,data,grouped){
+ const n=[...visible].filter(k=>data[k].masked).length
+ const m=edges.filter(x=>x[2]==='context').length
+ const word=code?(grouped?'groups':'unnamed'):'unnamed'
+ return (visible.size-n)+(code?' modules':' nodes')+' · '+(edges.length-m)+(code?' imports':' links')+(n?'  +  '+n+' '+word:'')
+}
+function changeGrouping(chosen){
+ const n=d.graph.files[chosen]
+ detail=!detail
+ navigate('lean/'+(n.masked?(detail?n.members[0]:n.group):chosen))
+}
+function render(){
+  let [route,key]=location.hash.slice(1).split('/')
+  if(['about','index'].includes(route)&&mode)return
+  disposeSpace()
+  mode=route==='lean'&&defaultLean?'lean':'map'
+  if(mode==='lean'){
+    if(d.graph.labels.groups.includes(key))detail=false
+    if(d.graph.labels.modules.includes(key))detail=true
+    d.graph.files=detail?detailed:folded
+    d.graph.positions.code=detail?d.graph.detailed:d.graph.overview
+    leanKey=Object.hasOwn(d.graph.files,key)?key:defaultLean
+  }
+  else focusNode=Object.hasOwn(d.graph.concepts,key)?key:d.start
+  document.title=(mode==='lean'?'Lean dependencies':'Research map')+' · '+d.name
+  space(graph)
+}
+function navigate(route){
+  const [name,key]=route.split('/')
+  const destination=spaceRoute(key||d.start,name==='lean')
+  if(location.hash===destination)render()
+  else location.hash=destination
+}
+graph.addEventListener('click',ev=>{
+ const a=ev.target.closest('[data-route]')
+ if(a)navigate(a.dataset.route)
+})
+function openIndex(){
+ const list=get('index').querySelector('details')
+ if(list)list.open=true
+ get('index').scrollIntoView({block:'start'})
+}
+window.addEventListener('hashchange',()=>{
+  if(location.hash==='#index'){openIndex();return}
+  if(location.hash==='#about')return
+  render()
+  if(graph.getBoundingClientRect().top<0)graph.scrollIntoView({block:'start'})
+})
+get('index').addEventListener('click',ev=>{
+ const a=ev.target.closest('a[href^="#"]')
+ if(a&&location.hash===a.getAttribute('href'))graph.scrollIntoView()
+})
+render()
+if(location.hash==='#index')requestAnimationFrame(openIndex)</script>
+</body>
+</html>

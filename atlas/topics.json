@@ -1,0 +1,245 @@
+{
+  "topics": [
+    {
+      "id": "lists",
+      "label": "Two-distance criterion",
+      "grade": "P",
+      "note": "Three or five seats stay vacant. Every label has at least 2k − 1 available starts. With at most two distances, the divisor inequalities are necessary and sufficient for all choices of lists.",
+      "ref": "projects/cyclic-assignments/signed-counts.md:53-63",
+      "owner": "gpt"
+    },
+    {
+      "id": "translation",
+      "label": "One vacant seat",
+      "grade": "E",
+      "note": "Each pair can rule out two common translations. In a group of order 2r + 1 at least one translation remains. General existence was reported by Graham.",
+      "ref": "projects/cyclic-assignments/signed-counts.md:17-19",
+      "paper": "https://hexagonmath.org/2612.11379v1",
+      "owner": "lab"
+    },
+    {
+      "id": "interpolation",
+      "label": "Independent starts",
+      "grade": "P",
+      "note": "A nonzero top coefficient of a divided Vandermonde determinant guarantees a packing on every admissible product of lists.",
+      "ref": "projects/cyclic-assignments/signed-counts.md:82-130",
+      "owner": "gpt"
+    },
+    {
+      "id": "sign",
+      "label": "Signed packing count",
+      "grade": "P",
+      "note": "For a fixed uncovered vertex, the coefficient equals the difference between the two numbers of labelled packings of opposite signs.",
+      "ref": "projects/cyclic-assignments/signed-counts.md:132-166",
+      "owner": "gpt"
+    },
+    {
+      "id": "cycles",
+      "label": "Cycle expansion",
+      "grade": "P",
+      "note": "Expanding over injections and then over cycles makes the losses from the labelling factorial visible.",
+      "ref": "projects/cyclic-assignments/signed-counts.md:167-222",
+      "owner": "gpt"
+    },
+    {
+      "id": "precision",
+      "label": "Prime powers",
+      "grade": "P",
+      "note": "After division by r!, the signed count agrees with the product of the differences to a precision controlled by active labels and total width. Examples attain each stated exponent.",
+      "ref": "projects/cyclic-assignments/signed-counts.md:29-51",
+      "owner": "gpt"
+    },
+    {
+      "id": "digit",
+      "label": "An extra digit",
+      "grade": "P",
+      "note": "When the total width is small, the extreme coefficients of a Laurent polynomial determine an additional congruence.",
+      "ref": "projects/cyclic-assignments/signed-counts.md:223-263",
+      "owner": "gpt"
+    },
+    {
+      "id": "necessity",
+      "label": "Divisor obstruction",
+      "grade": "P",
+      "note": "A family of forbidden starts can remove enough residue classes to block all placements when a divisor bound fails.",
+      "ref": "projects/cyclic-assignments/signed-counts.md:276-288",
+      "owner": "gpt"
+    },
+    {
+      "id": "frequencies",
+      "label": "Separating frequencies",
+      "grade": "P",
+      "note": "Cyclotomic relations separate ratios of two nonidentical sine columns at distinct invertible frequencies.",
+      "ref": "projects/cyclic-assignments/signed-counts.md:290-321",
+      "owner": "gpt"
+    },
+    {
+      "id": "roots",
+      "label": "Deleting frequencies",
+      "grade": "P",
+      "note": "After unavailable frequencies are removed, the two-distance coefficient reduces to coefficients of real-rooted polynomials. Two different ratios prevent the required cancellations.",
+      "ref": "projects/cyclic-assignments/signed-counts.md:323-359",
+      "owner": "gpt"
+    },
+    {
+      "id": "marked",
+      "label": "A marked pair",
+      "grade": "P",
+      "note": "A telescoping sum of signed differences forces many placements whose distinguished pair starts at one of the specified positions.",
+      "ref": "projects/cyclic-assignments/signed-counts.md:361-390",
+      "owner": "gpt"
+    },
+    {
+      "id": "many",
+      "label": "More than two distances",
+      "grade": "P",
+      "note": "A width bound keeps the degree of a nonzero polynomial below the degree of the cyclotomic polynomial. This yields a sufficient condition for arbitrary distance sets.",
+      "ref": "projects/cyclic-assignments/signed-counts.md:441-453",
+      "owner": "gpt"
+    },
+    {
+      "id": "count",
+      "label": "How many packings?",
+      "grade": "P",
+      "note": "Separate arguments count translates for one unused vertex and give a product lower bound on starting lists for several unused vertices.",
+      "ref": "projects/cyclic-assignments/signed-counts.md:455-498",
+      "owner": "gpt"
+    },
+    {
+      "id": "cancellation",
+      "label": "Cancellation examples",
+      "grade": "P",
+      "note": "At orders 9 and 15 there are equally many positive and negative packings with a fixed uncovered vertex, although packings exist.",
+      "ref": "projects/cyclic-assignments/signed-counts.md:500-521",
+      "owner": "gpt"
+    }
+  ],
+  "edges": [
+    [
+      "translation",
+      "lists",
+      "method",
+      "A single translation orbit can be blocked once more seats are left unused.",
+      "projects/cyclic-assignments/signed-counts.md:17-19"
+    ],
+    [
+      "interpolation",
+      "sign",
+      "proof",
+      "With one hole the coefficient has a signed combinatorial interpretation.",
+      "projects/cyclic-assignments/signed-counts.md:132-165"
+    ],
+    [
+      "sign",
+      "cycles",
+      "proof",
+      "Labelled injections are counted using the same sine columns.",
+      "projects/cyclic-assignments/signed-counts.md:167-190"
+    ],
+    [
+      "cycles",
+      "precision",
+      "proof",
+      "Cycle contributions control the denominators at the chosen prime.",
+      "projects/cyclic-assignments/signed-counts.md:190-222"
+    ],
+    [
+      "digit",
+      "precision",
+      "proof",
+      "The width argument sharpens the basic valuation bound.",
+      "projects/cyclic-assignments/signed-counts.md:223-263"
+    ],
+    [
+      "cycles",
+      "digit",
+      "proof",
+      "The expansion isolates the terms that can affect the next digit.",
+      "projects/cyclic-assignments/signed-counts.md:212-253"
+    ],
+    [
+      "necessity",
+      "lists",
+      "proof",
+      "The divisor tests are forced by explicit lists.",
+      "projects/cyclic-assignments/signed-counts.md:276-288"
+    ],
+    [
+      "frequencies",
+      "roots",
+      "proof",
+      "Two different ratios give independent equations after the deletions.",
+      "projects/cyclic-assignments/signed-counts.md:323-359"
+    ],
+    [
+      "roots",
+      "lists",
+      "proof",
+      "Sufficiency follows by finding a nonzero coefficient.",
+      "projects/cyclic-assignments/signed-counts.md:323-359"
+    ],
+    [
+      "interpolation",
+      "lists",
+      "proof",
+      "A common nonvanishing coefficient works on every product of admissible lists.",
+      "projects/cyclic-assignments/signed-counts.md:265-274"
+    ],
+    [
+      "sign",
+      "marked",
+      "proof",
+      "Tracking one pair refines the signed enumeration by its initial vertex.",
+      "projects/cyclic-assignments/signed-counts.md:391-434"
+    ],
+    [
+      "marked",
+      "many",
+      "method",
+      "Keeping more frequencies out of the product leads to a degree test.",
+      "projects/cyclic-assignments/signed-counts.md:441-453"
+    ],
+    [
+      "interpolation",
+      "many",
+      "proof",
+      "The width condition proves the coefficient is nonzero.",
+      "projects/cyclic-assignments/signed-counts.md:441-453"
+    ],
+    [
+      "interpolation",
+      "count",
+      "proof",
+      "Reducing on the product grid also bounds the number of successes.",
+      "projects/cyclic-assignments/signed-counts.md:473-498"
+    ],
+    [
+      "precision",
+      "count",
+      "proof",
+      "A known nonzero signed count bounds the number of unsigned packings.",
+      "projects/cyclic-assignments/signed-counts.md:457-471"
+    ],
+    [
+      "translation",
+      "count",
+      "proof",
+      "Each orbit of solutions contributes at least one permitted translate.",
+      "projects/cyclic-assignments/signed-counts.md:457-471"
+    ],
+    [
+      "marked",
+      "cancellation",
+      "method",
+      "A position can be forced even in an example with total count zero after signs.",
+      "projects/cyclic-assignments/signed-counts.md:424-439"
+    ],
+    [
+      "cancellation",
+      "sign",
+      "method",
+      "A vanishing signed count alone does not exclude solutions.",
+      "projects/cyclic-assignments/signed-counts.md:500-521"
+    ]
+  ]
+}

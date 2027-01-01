@@ -6,7 +6,7 @@
 
 On a circle with an odd number of positions, each label prescribes a pair of seats at a given distance. If three or five positions remain unused and there are at most two distances, a divisor test characterises exactly when every set of sufficiently large starting lists works. A separate theorem gives a sharp congruence for a signed count when the order is a power of an odd prime.
 
-The paper and its claim register are in this revision.
+[Original paper](https://github.com/zh3nggg/match-combinatorics/blob/88158d275ac978611c6fd7861fa903926b7f3ef4/projects/cyclic-assignments/signed-counts.md) · [Claim register](https://github.com/zh3nggg/match-combinatorics/blob/88158d275ac978611c6fd7861fa903926b7f3ef4/STATUS.md) · [Research commit](https://github.com/zh3nggg/match-combinatorics/commit/88158d275ac978611c6fd7861fa903926b7f3ef4)
 
 ## Verifying a revision
 

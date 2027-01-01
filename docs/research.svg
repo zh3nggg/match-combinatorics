@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="434" viewBox="0 0 840 434" role="img" aria-labelledby="tit desc">
+  <title id="tit">MATCH · Research map</title><desc id="desc">14 topics  ·  9 unnamed points. Select to open the interactive three-dimensional view.</desc>
+  <defs><radialGradient id="bg" cy="50%" r="80%"><stop stop-color="#193e4d"/><stop offset="1" stop-color="#0b202e"/></radialGradient></defs>
+  <rect x="1" y="1" width="838" height="432" rx="24" fill="url(#bg)"/>
+  <text x="31" y="53" font-family="Segoe UI,Arial,sans-serif" font-size="39" font-weight="650" fill="#fff">Research map</text><text x="32" y="87" font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="450" fill="#bcd5df">14 topics  ·  9 unnamed points</text>
+  <circle cx="783" cy="51" r="26" fill="#284c59"/><path d="M772 62l22-22m-20 0h20v20" fill="none" stroke="#dcfff4" stroke-width="3.5" stroke-linecap="round"/>
+<g opacity="0.69"><path d="M496.2 239.7L537.5 291" stroke="#93b7c8" stroke-width="2.6" /><path d="M537.5 291l-1.9 -7.5l-5 4Z" fill="#93b7c8"/></g>
+<g opacity="0.69"><path d="M550.1 297.9L664.1 295.9" stroke="#93b7c8" stroke-width="2.6" /><path d="M664.1 295.9l-7.1 -3.1l0.1 6.4Z" fill="#93b7c8"/></g>
+<g opacity="0.69"><path d="M677.2 290L706.2 249.4" stroke="#93b7c8" stroke-width="2.6" /><path d="M706.2 249.4l-6.7 3.8l5.2 3.7Z" fill="#93b7c8"/></g>
+<g opacity="0.69"><path d="M773.2 282.8L718.9 247" stroke="#93b7c8" stroke-width="2.6" /><path d="M718.9 247l4.1 6.5l3.5 -5.4Z" fill="#93b7c8"/></g>
+<g opacity="0.69"><path d="M680.1 295.1L770 287.4" stroke="#93b7c8" stroke-width="2.6" /><path d="M770 287.4l-7.2 -2.6l0.6 6.4Z" fill="#93b7c8"/></g>
+<g opacity="0.69"><path d="M536.3 299.8L483.7 313.5" stroke="#93b7c8" stroke-width="2.6" /><path d="M483.7 313.5l7.6 1.4l-1.6 -6.2Z" fill="#93b7c8"/></g>
+<g opacity="0.69"><path d="M470.7 308.7L450.2 263.6" stroke="#93b7c8" stroke-width="2.6" stroke-dasharray="9 7"/><path d="M450.2 263.6l0 7.7l5.9 -2.7Z" fill="#93b7c8"/></g>
+<g opacity="0.69"><path d="M481 236.5L455 249.9" stroke="#93b7c8" stroke-width="2.6" /><path d="M455 249.9l7.7 -0.3l-3 -5.7Z" fill="#93b7c8"/></g>
+<g opacity="0.69"><path d="M499.7 229.7L598.9 207.6" stroke="#93b7c8" stroke-width="2.6" /><path d="M598.9 207.6l-7.5 -1.6l1.4 6.3Z" fill="#93b7c8"/></g>
+<g opacity="0.69"><path d="M704.8 239.8L616.2 208.6" stroke="#93b7c8" stroke-width="2.6" /><path d="M616.2 208.6l5.5 5.4l2.1 -6.1Z" fill="#93b7c8"/></g>
+<g opacity="0.69"><path d="M545.6 169.5L599.9 201.1" stroke="#93b7c8" stroke-width="2.6" /><path d="M599.9 201.1l-4.4 -6.3l-3.2 5.6Z" fill="#93b7c8"/></g>
+<g opacity="0.69"><path d="M478.9 322.3L500.7 350.1" stroke="#93b7c8" stroke-width="2.6" stroke-dasharray="9 7"/><path d="M500.7 350.1l-1.8 -7.5l-5.1 4Z" fill="#93b7c8"/></g>
+<g opacity="0.69"><path d="M511 351.2L538.5 305.7" stroke="#93b7c8" stroke-width="2.6" stroke-dasharray="9 7"/><path d="M538.5 305.7l-6.4 4.3l5.5 3.3Z" fill="#93b7c8"/></g>
+<g opacity="0.69"><path d="M54.7 341.2L75.2 308.7" stroke="#93b7c8" stroke-width="2.6" stroke-dasharray="8 5 2 5"/><path d="M75.2 308.7l-6.5 4.2l5.4 3.4Z" fill="#93b7c8"/></g>
+<g opacity="0.69"><path d="M84.5 295.7L115.4 258.1" stroke="#93b7c8" stroke-width="2.6" stroke-dasharray="8 5 2 5"/><path d="M115.4 258.1l-6.9 3.4l5 4.1Z" fill="#93b7c8"/></g>
+<g opacity="0.69"><path d="M127 247.4L178.9 213.8" stroke="#93b7c8" stroke-width="2.6" stroke-dasharray="8 5 2 5"/><path d="M178.9 213.8l-7.6 1.1l3.5 5.4Z" fill="#93b7c8"/></g>
+<g opacity="0.69"><path d="M193.1 206.6L268.5 179.7" stroke="#93b7c8" stroke-width="2.6" stroke-dasharray="8 5 2 5"/><path d="M268.5 179.7l-7.7 -0.7l2.2 6.1Z" fill="#93b7c8"/></g>
+<g opacity="0.69"><path d="M270.4 172.3L212.6 151.3" stroke="#93b7c8" stroke-width="2.6" stroke-dasharray="8 5 2 5"/><path d="M212.6 151.3l5.5 5.4l2.2 -6.1Z" fill="#93b7c8"/></g>
+<g opacity="0.69"><path d="M197.4 146L165 135.4" stroke="#93b7c8" stroke-width="2.6" stroke-dasharray="8 5 2 5"/><path d="M165 135.4l5.7 5.2l2 -6.1Z" fill="#93b7c8"/></g>
+<g opacity="0.69"><path d="M147.9 129.8L122.6 121.4" stroke="#93b7c8" stroke-width="2.6" stroke-dasharray="8 5 2 5"/><path d="M122.6 121.4l5.6 5.3l2 -6.1Z" fill="#93b7c8"/></g>
+<g opacity="0.69"><path d="M288.4 170.7L334.4 143.8" stroke="#93b7c8" stroke-width="2.6" stroke-dasharray="8 5 2 5"/><path d="M334.4 143.8l-7.7 0.8l3.3 5.6Z" fill="#93b7c8"/></g>
+<g opacity="1"><path d="M527.1 166L434.2 180.3" stroke="#ffedcd" stroke-width="3.8" stroke-dasharray="9 7"/><path d="M434.2 180.3l10.6 3l-1.4 -9.1Z" fill="#ffedcd"/></g>
+<g opacity="1"><path d="M450.5 147.6L429.6 171.8" stroke="#ffedcd" stroke-width="3.8" /><path d="M429.6 171.8l10 -4.6l-7 -6Z" fill="#ffedcd"/></g>
+<g opacity="1"><path d="M421.3 200.4L421.1 196.4" stroke="#ffedcd" stroke-width="3.8" /><path d="M421.1 196.4l-4.1 10.2l9.2 -0.4Z" fill="#ffedcd"/></g>
+<g opacity="1"><path d="M481.8 226.1L431.8 190.5" stroke="#ffedcd" stroke-width="3.8" /><path d="M431.8 190.5l5.5 9.5l5.3 -7.5Z" fill="#ffedcd"/></g>
+<g opacity="1"><path d="M289.8 176.2L406.4 181.7" stroke="#ffedcd" stroke-width="3.8" stroke-dasharray="8 5 2 5"/><path d="M406.4 181.7l-9.8 -5.1l-0.4 9.2Z" fill="#ffedcd"/></g>
+<g opacity="1"><path d="M353.4 142.8L408.3 175.3" stroke="#ffedcd" stroke-width="3.8" stroke-dasharray="8 5 2 5"/><path d="M408.3 175.3l-6.3 -9l-4.7 7.9Z" fill="#ffedcd"/></g>
+<path d="M527 154.5h20v20h-20Z" stroke="#54dfbc" stroke-width="3" fill="none"/>
+<circle cx="489.9" cy="231.9" r="10" fill="#54dfbc"/>
+<circle cx="543.1" cy="298" r="7" fill="#54dfbc"/>
+<circle cx="673.1" cy="295.7" r="7" fill="#54dfbc"/>
+<circle cx="711.4" cy="242.1" r="7" fill="#54dfbc"/>
+<circle cx="779" cy="286.6" r="7" fill="#54dfbc"/>
+<circle cx="456.4" cy="140.8" r="9" fill="#54dfbc"/>
+<circle cx="425.8" cy="229.4" r="6" fill="#54dfbc"/>
+<circle cx="421.7" cy="209.4" r="9" fill="#54dfbc"/>
+<circle cx="474" cy="316" r="8" fill="#54dfbc"/>
+<circle cx="446.1" cy="254.5" r="8" fill="#54dfbc"/>
+<circle cx="607.7" cy="205.6" r="7" fill="#54dfbc"/>
+<circle cx="506.9" cy="358" r="8" fill="#54dfbc"/>
+<circle cx="344.8" cy="137.7" r="10" fill="#f5a296"/>
+<circle cx="121.1" cy="251.2" r="7" fill="#f5a296"/>
+<circle cx="279.8" cy="175.7" r="10" fill="#f5a296"/>
+<circle cx="186.5" cy="208.9" r="7" fill="#f5a296"/>
+<circle cx="51" cy="347.1" r="7" fill="#f5a296"/>
+<circle cx="204.1" cy="148.2" r="7" fill="#f5a296"/>
+<circle cx="80" cy="301.1" r="7" fill="#f5a296"/>
+<circle cx="112.2" cy="118" r="9" fill="#f5a296"/>
+<circle cx="155.5" cy="132.3" r="8" fill="#f5a296"/>
+<circle cx="420.4" cy="182.4" r="18" fill="#082132" stroke="white" stroke-width="3"/>
+<circle cx="420.4" cy="182.4" r="12" fill="#54dfbc"/>
+<text x="379" y="53" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="550" fill="#93ecda">Two-distance criterion</text>
+<path d="M31 382H809" stroke="#3b5967"/><text x="31" y="416" font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="500" fill="#e1f4ef">● GPT &#160; □ Earlier work</text>
+   <rect x="414" y="400" width="15" height="15" rx="3" fill="#54dfbc"/><text x="440" y="416" font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="500" fill="#d3e2e8">Published</text>
+   <rect x="610" y="400" width="15" height="15" rx="3" fill="#f5a296"/><text x="636" y="416" font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="500" fill="#d3e2e8">Unreleased</text></svg>
