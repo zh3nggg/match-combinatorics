@@ -8,7 +8,7 @@ If each pair is assigned a distance in advance, can the pairs be placed around a
 
 On a circle with an odd number of positions, each label prescribes a pair of seats at a given distance. If three or five positions remain unused and there are at most two distances, a divisor test characterises exactly when every set of sufficiently large starting lists works. A separate theorem gives a sharp congruence for a signed count when the order is a power of an odd prime.
 
-[Project directory](projects/README.md) · [Claims and grades](STATUS.md) · [Publication record](HISTORY.md) · [Corrections](CORRECTIONS.md)
+[Results at a glance](#results-at-a-glance) · [Project directory](projects/README.md) · [Claims and grades](STATUS.md) · [Publication record](HISTORY.md) · [Corrections](CORRECTIONS.md)
 
 ## Explore the research
 
@@ -24,6 +24,18 @@ Colour indicates status. Shape identifies recorded AI assistance. Choose a topic
 |---|---|
 | **[Prescribed data on cycles](projects/cyclic-assignments/guide.md)** | Which lists of distances, sums or colours can occur together? |
 | **[Rank and the cost of exchange](projects/rank-and-cost/guide.md)** | How much rank can a constrained assignment attain, and what must it cost? |
+
+## Results at a glance
+
+In an odd cyclic group of order n, each of k labels prescribes the difference between two vertices. A starting list specifies which first vertices that label may use. A packing uses each vertex at most once.
+
+| Topic | Result | Grade and source |
+|---|---|---|
+| Starting lists for two distances | With three or five unused vertices and at most two cyclic distances, a divisor test is necessary and sufficient for every family of lists of size at least 2k − 1. This size is sharp. | **P** · [Divisor test](projects/cyclic-assignments/signed-counts.md?plain=1#L53-L63) |
+| Signed counts at prime powers | With one fixed hole at odd prime-power order, dividing the signed count by k! gives the product of the differences modulo an explicit power of the prime. Examples attain the stated precision. | **P** · [Congruence](projects/cyclic-assignments/signed-counts.md?plain=1#L29-L51) |
+| Location of a marked pair | Under the width bound, differences of signed counts with a prescribed start detect a marked pair even when the total signed count can vanish. | **P** · [Identity](projects/cyclic-assignments/signed-counts.md?plain=1#L361-L390) |
+| More than two distances | A sufficient width bound involving Euler’s totient guarantees a packing for every family of lists of size at least 2k − 1. | **P** · [Width bound](projects/cyclic-assignments/signed-counts.md?plain=1#L441-L453) |
+| Number of labelled packings | Translation gives a lower bound with one uncovered vertex. With more holes, nonzero polynomial coefficients give further bounds for the stated starting lists. | **P** · [Counting](projects/cyclic-assignments/signed-counts.md?plain=1#L455-L498) |
 
 ## Verification
 
