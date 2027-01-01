@@ -1,6 +1,6 @@
 # Rank and the cost of exchange
 
-[MATCH](../../README.md) · [Research index](../../STATUS.md) · [FORGE](https://github.com/zh3nggg/FORGE) · Discrete mathematics
+[MATCH](../../README.md) · [Project directory](../README.md) · [Claims and grades](../../STATUS.md) · [Publication record](../../HISTORY.md)
 
 **How much rank can a constrained assignment attain, and what must it cost?**
 
